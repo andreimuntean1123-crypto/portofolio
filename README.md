@@ -1,0 +1,193 @@
+# Portofoliu web
+
+Site de portofoliu, într-o singură pagină, în română. Prezintă patru proiecte —
+**PlantDoc**, **Honni AI**, **NextTravelAI** și **Resort Del Sol** — cu problema,
+soluția, funcțiile, tehnologiile, contribuția mea, starea proiectului și capturi
+luate din aplicațiile reale.
+
+Site static: HTML, CSS și JavaScript. Fără framework, fără pas de build, fără
+dependențe externe.
+
+---
+
+## 1. Cum îl deschizi pe calculatorul tău
+
+Nu trebuie instalat nimic. Ai nevoie doar de un server static, pentru că fonturile
+și imaginile se încarcă mai bine așa decât deschizând fișierul direct.
+
+```bash
+# varianta cu Python (există deja pe majoritatea calculatoarelor)
+python3 -m http.server 8000
+
+# sau, dacă ai Node.js
+npx http-server -p 8000
+```
+
+Apoi deschizi <http://localhost:8000>.
+
+Deschiderea directă a fișierului `index.html` (dublu-clic) funcționează în mare
+parte, dar un server local e mai aproape de cum va arăta site-ul publicat.
+
+---
+
+## 2. Ce se află în fiecare fișier
+
+```
+index.html                 toată pagina — antet, hero, proiecte, despre,
+                           proces, servicii, contact, subsol
+assets/css/style.css       designul, în ordinea secțiunilor din pagină
+assets/css/fonts.css       declarațiile de font (fișiere găzduite local)
+assets/js/main.js          meniul de telefon, galeria de capturi, animațiile
+assets/fonts/              Inter Tight și Instrument Serif (.woff2)
+assets/img/                capturile celor patru proiecte + imaginea Open Graph
+assets/favicon.svg         iconița din tab-ul browserului
+.nojekyll                  necesar dacă publici pe GitHub Pages
+```
+
+Fiecare fișier are comentarii în română care spun ce face fiecare bucată.
+
+---
+
+## 3. Ce vei vrea să modifici cel mai des
+
+### Datele de contact
+
+**Acesta este singurul loc din site unde lipsesc informații.** Nu am inventat
+niciun nume, e-mail, telefon sau profil social.
+
+În `index.html`, caută comentariul `DE COMPLETAT` (secțiunea `#contact`). Acolo
+găsești două blocuri:
+
+- `contact-pending` — ce se vede acum („datele de contact se adaugă în curând");
+- `contact-ready` — un bloc comentat, pregătit. Îl decomentezi, completezi
+  adresa reală și ștergi blocul `contact-pending`.
+
+Dacă vrei și un nume afișat, îl adaugi în antet (`brand-name`) și în subsol
+(`footer-brand`) — în locul textului „Portofoliu web".
+
+### Culorile
+
+Toate stau la începutul fișierului `assets/css/style.css`, în blocul `:root`:
+
+| Variabilă      | Valoare   | Unde se folosește                        |
+| -------------- | --------- | ---------------------------------------- |
+| `--cream`      | `#FAF8F2` | fundalul principal                       |
+| `--ink`        | `#151713` | textul și secțiunile închise             |
+| `--gray`       | `#898C82` | linii subțiri și titlurile mari în italic |
+| `--lime`       | `#D9F24F` | accentul                                 |
+| `--gray-text`  | `#5F6259` | text secundar pe fundal deschis          |
+| `--gray-onink` | `#A9ACA1` | text secundar pe fundal închis           |
+
+`--gray-text` și `--gray-onink` există dintr-un motiv practic: `#898C82` pe crem
+are un contrast de doar 3,2:1, prea puțin pentru paragrafe (norma este 4,5:1).
+Nuanțele derivate ajung la 5,8:1, respectiv 7,4:1, deci textul rămâne lizibil
+inclusiv pentru cineva cu vedere slabă. `#898C82` rămâne folosit acolo unde e
+potrivit: linii și titluri mari, unde pragul este 3:1.
+
+### Textele proiectelor
+
+Sunt direct în `index.html`, fiecare proiect într-un `<article class="project">`.
+Structura se repetă identic la toate patru, deci ce înveți la primul se aplică
+peste tot.
+
+### Adăugarea unui proiect nou
+
+1. Copiază un bloc `<article class="project">` întreg.
+2. Schimbă `id`-ul articolului și `id`-ul imaginii mari (`...-shot`).
+3. La fiecare miniatură, actualizează `aria-controls` cu noul `id` al imaginii,
+   plus `data-src` și `data-alt`.
+4. Alternează clasa `project-alt` (o pui la proiectele pare), ca imaginea să
+   sară de la stânga la dreapta.
+
+JavaScript-ul nu trebuie atins — galeria se leagă singură de orice bloc nou.
+
+---
+
+## 4. Capturile de ecran
+
+Cele 18 capturi din `assets/img/` sunt reale: fiecare proiect a fost pornit
+local, iar paginile au fost fotografiate la **1440 × 900** pentru desktop și
+**390 × 844** pentru telefon, apoi salvate în WebP (aproximativ 1,7 MB în total,
+pentru toate).
+
+Imaginile se încarcă amânat (`loading="lazy"`) și au dimensiunile scrise în
+HTML, ca pagina să nu sară în timp ce se încarcă.
+
+Ca să refaci o captură: pornești proiectul respectiv, faci poza la aceeași
+dimensiune și înlocuiești fișierul din `assets/img/`, păstrând numele.
+
+---
+
+## 5. Cum a fost verificat
+
+Testat cu un browser automat (Chromium) la cinci lățimi — 1440, 1280, 768, 390
+și 320 px:
+
+- **fără derulare orizontală** la nicio lățime;
+- **zero erori în consolă** și zero cereri eșuate;
+- **zero imagini rupte** (toate cele 22);
+- un singur `<h1>` pe pagină, niciun link gol;
+- meniul de telefon se deschide, se închide cu **Escape** și la alegerea unui link;
+- galeria de capturi funcționează cu mouse-ul și cu **săgețile de la tastatură**
+  (plus `Home` / `End`);
+- toate elementele interactive au inel de focalizare vizibil.
+
+Alte lucruri incluse: link „Sari la proiecte" pentru cei care navighează cu
+tastatura, text alternativ descriptiv la fiecare captură, structură semantică
+(`header`, `main`, `section`, `article`, `footer`) și respectarea setării
+„mișcare redusă" din sistemul de operare — animațiile se opresc singure.
+
+---
+
+## 6. Publicare
+
+Site-ul este static, deci merge oriunde. Nu are nevoie de build.
+
+### Varianta A — GitHub Pages (gratuit, cel mai simplu)
+
+1. GitHub → repo-ul `portofolio` → **Settings** → **Pages**.
+2. *Source*: **Deploy from a branch**.
+3. *Branch*: **main**, folder: **/ (root)** → **Save**.
+4. După aproximativ un minut, site-ul este la
+   `https://andreimuntean1123-crypto.github.io/portofolio/`.
+
+Fișierul `.nojekyll` este deja în repo — fără el, GitHub Pages ar putea sări
+peste unele fișiere.
+
+### Varianta B — Vercel (dacă vrei domeniu propriu mai ușor)
+
+1. <https://vercel.com> → **Add New** → **Project**.
+2. Alegi repo-ul `portofolio`.
+3. *Framework Preset*: **Other**. Comanda de build și folderul de ieșire se lasă
+   goale.
+4. **Deploy**.
+
+### După publicare
+
+În `index.html`, actualizează adresa din două locuri, ca previzualizările pe
+WhatsApp, Facebook și Telegram să arate corect:
+
+```html
+<link rel="canonical" href="ADRESA-TA-REALĂ">
+<meta property="og:image" content="ADRESA-TA-REALĂ/assets/img/og.png">
+```
+
+(`og:image` trebuie să fie o adresă completă, care începe cu `https://` —
+majoritatea rețelelor sociale nu acceptă adrese relative.)
+
+---
+
+## 7. Ce mai lipsește
+
+Lista completă este în [`DE-COMPLETAT.md`](DE-COMPLETAT.md).
+
+---
+
+## 8. Licențe
+
+Fonturile **Inter Tight** și **Instrument Serif** sunt sub
+SIL Open Font License 1.1, deci pot fi găzduite local fără probleme.
+
+Capturile de ecran arată proiecte proprii. **Resort Del Sol** este un proiect
+demonstrativ pentru un hotel fictiv — este marcat ca atare în pagină, în două
+locuri, și nu trebuie prezentat vreodată ca lucrare pentru un client real.
