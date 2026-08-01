@@ -38,6 +38,7 @@ index.html                 toată pagina — antet, hero, proiecte, despre,
 assets/css/style.css       designul, în ordinea secțiunilor din pagină
 assets/css/fonts.css       declarațiile de font (fișiere găzduite local)
 assets/js/main.js          meniul de telefon, galeria de capturi, animațiile
+assets/js/contact.js       formularul de contact (mailto, fără server)
 assets/fonts/              Inter Tight și Instrument Serif (.woff2)
 assets/img/                capturile celor patru proiecte + imaginea Open Graph
 assets/favicon.svg         iconița din tab-ul browserului
@@ -50,17 +51,27 @@ Fiecare fișier are comentarii în română care spun ce face fiecare bucată.
 
 ## 3. Ce vei vrea să modifici cel mai des
 
-### Datele de contact
+### Formularul de contact
 
-**Acesta este singurul loc din site unde lipsesc informații.** Nu am inventat
-niciun nume, e-mail, telefon sau profil social.
+Secțiunea de contact are un formular real: e-mail/Telegram/telefon, ce
+serviciu interesează vizitatorul și un mesaj. Nu există server propriu —
+la trimitere se deschide aplicația de e-mail a vizitatorului, cu totul
+deja scris, adresat către tine.
 
-În `index.html`, caută comentariul `DE COMPLETAT` (secțiunea `#contact`). Acolo
-găsești două blocuri:
+**Singura schimbare obligatorie** e în `assets/js/contact.js`:
 
-- `contact-pending` — ce se vede acum („datele de contact se adaugă în curând");
-- `contact-ready` — un bloc comentat, pregătit. Îl decomentezi, completezi
-  adresa reală și ștergi blocul `contact-pending`.
+```js
+const CONTACT_EMAIL = 'ADRESA@EXEMPLU.COM';
+```
+
+Pune-ți adresa reală acolo. Cât timp rămâne substituentul, formularul
+funcționează vizual, dar la trimitere spune vizitatorului că „formularul
+nu este încă activat", în loc să deschidă un e-mail către o adresă
+inexistentă.
+
+Dacă vrei să adaugi și linkuri directe (telefon, GitHub, rețele) lângă
+formular, în `index.html` există blocul comentat `contact-ready`, gata de
+completat.
 
 Dacă vrei și un nume afișat, îl adaugi în antet (`brand-name`) și în subsol
 (`footer-brand`) — în locul textului „Portofoliu web".

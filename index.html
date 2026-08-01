@@ -637,38 +637,73 @@
   <!-- ══════════════════════════ CONTACT ══════════════════════════ -->
   <!--
        ┌────────────────────────────────────────────────────────────────┐
-       │  DE COMPLETAT                                                  │
-       │  Datele de contact nu au fost încă furnizate, așa că nu am     │
-       │  inventat niciun nume, e-mail, telefon sau profil social.      │
-       │  Când le ai, înlocuiește blocul „contact-pending" de mai jos   │
-       │  cu blocul comentat „contact-ready" — e singurul loc din site  │
-       │  care trebuie modificat.                                       │
+       │  DE COMPLETAT — o singură adresă de schimbat                   │
+       │  Formularul de mai jos nu are server propriu: la trimitere     │
+       │  deschide aplicația de e-mail a vizitatorului, cu mesajul deja │
+       │  scris, adresat la CONTACT_EMAIL din contact.js. Acum acolo    │
+       │  stă un substituent — pune adresa reală înainte de publicare,  │
+       │  altfel mesajele pleacă spre o adresă care nu există.          │
+       │  E singurul loc din site care trebuie modificat.               │
        └────────────────────────────────────────────────────────────────┘
   -->
   <section class="contact" id="contact" aria-labelledby="contact-titlu">
-    <div class="shell">
-      <p class="eyebrow">Contact</p>
-      <h2 class="contact-title" id="contact-titlu">Ai o idee? <em>Hai să vorbim.</em></h2>
-
-      <div class="contact-pending">
+    <div class="shell contact-grid">
+      <div class="contact-intro">
+        <p class="eyebrow">Contact</p>
+        <h2 class="contact-title" id="contact-titlu">Ai un proiect? <em>Hai să vorbim.</em></h2>
         <p class="contact-lead">
-          Datele de contact urmează să fie adăugate aici. Până atunci, proiectele de mai sus
-          pot fi deschise și verificate în întregime — fiecare are link către site și către codul sursă.
-        </p>
-        <p class="contact-note">
-          <span class="pill pill-dark"><span class="pill-dot" aria-hidden="true"></span>Datele de contact se adaugă în curând</span>
+          Scrie-mi cum te pot contacta și câteva cuvinte despre ce ai nevoie.
+          La „Trimite" se deschide aplicația ta de e-mail, cu mesajul deja pregătit —
+          verifici și apeși trimite, ca la orice e-mail obișnuit.
         </p>
       </div>
 
-      <!-- contact-ready — decomentează și completează:
-      <div class="contact-ready">
-        <a class="contact-big" href="mailto:ADRESA@EXEMPLU.COM">ADRESA@EXEMPLU.COM</a>
-        <ul class="contact-links">
-          <li><a href="tel:+000000000000">+00 000 000 000</a></li>
-          <li><a href="https://..." target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
-        </ul>
-      </div>
-      -->
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="cf-contact">E-mail, Telegram sau telefon</label>
+          <input
+            type="text"
+            id="cf-contact"
+            name="contact"
+            required
+            autocomplete="off"
+            placeholder="nume@exemplu.com · @username · +373 6xx xxx xxx"
+          >
+        </div>
+
+        <div class="field">
+          <label for="cf-service">Ce te interesează</label>
+          <select id="cf-service" name="service">
+            <option value="">Alege o opțiune (opțional)</option>
+            <option>Site de prezentare</option>
+            <option>Pagină pentru afacere locală</option>
+            <option>Site simplu, fără AI</option>
+            <option>Landing page</option>
+            <option>Bot pentru Telegram</option>
+            <option>Redesign pentru un site vechi</option>
+            <option>Adaptare pentru mobil</option>
+            <option>Prototip sau proiect demonstrativ</option>
+            <option>Altceva</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="cf-message">Spune-mi mai multe</label>
+          <textarea
+            id="cf-message"
+            name="message"
+            rows="4"
+            required
+            placeholder="Ce vrei să construiești, pentru cine e site-ul, orice detaliu util."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-solid">
+          Trimite mesajul <span class="arrow" aria-hidden="true">↗</span>
+        </button>
+
+        <p class="form-note" id="cf-note" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 </main>
@@ -682,5 +717,6 @@
 </footer>
 
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/contact.js" defer></script>
 </body>
 </html>

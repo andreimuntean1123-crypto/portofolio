@@ -186,7 +186,6 @@ code {
   background: var(--lime);
   box-shadow: 0 0 0 3px rgba(217, 242, 79, .28);
 }
-.pill-dark { color: var(--gray-onink); }
 
 /* ---------- 3. Antet și navigare ---------- */
 .site-header {
@@ -545,8 +544,18 @@ code {
   border-radius: clamp(1.5rem, 4vw, 2.5rem) clamp(1.5rem, 4vw, 2.5rem) 0 0;
   padding: clamp(4.5rem, 11vw, 8rem) 0 clamp(4rem, 9vw, 6.5rem);
 }
+.contact .btn-solid { background: var(--lime); color: var(--ink); }
+.contact .btn-solid:hover { background: var(--cream); }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: start;
+}
+
 .contact-title {
-  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  font-size: clamp(2.5rem, 6vw, 4rem);
   line-height: 1.1;
   max-width: 14ch;
 }
@@ -555,12 +564,62 @@ code {
   font-weight: 400; color: var(--lime);
 }
 .contact-lead {
-  margin-top: 2.5rem;
-  font-size: clamp(1.0625rem, 1.6vw, 1.1875rem);
+  margin-top: 1.75rem;
+  font-size: 1.0625rem;
   color: var(--gray-onink);
-  max-width: 50ch;
+  max-width: 42ch;
 }
-.contact-note { margin-top: 2rem; }
+
+/* ---------- Formularul ---------- */
+.contact-form { display: grid; gap: 1.5rem; }
+
+.field { display: grid; gap: .55rem; }
+.field label {
+  font-size: .75rem; font-weight: 600;
+  letter-spacing: .1em; text-transform: uppercase;
+  color: var(--gray-onink);
+}
+
+.field input,
+.field select,
+.field textarea {
+  font: inherit;
+  font-size: .9375rem;
+  color: var(--cream);
+  background: rgba(255, 255, 255, .05);
+  border: 1px solid var(--line-dark);
+  border-radius: .75rem;
+  padding: .85rem 1rem;
+  transition: border-color .2s var(--ease), background-color .2s var(--ease);
+}
+.field textarea { resize: vertical; min-height: 6rem; }
+.field input::placeholder,
+.field textarea::placeholder { color: var(--gray-onink); opacity: .8; }
+
+.field input:hover,
+.field select:hover,
+.field textarea:hover { border-color: var(--gray-onink); }
+
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible {
+  outline: none;
+  border-color: var(--lime);
+  background: rgba(255, 255, 255, .08);
+}
+
+/* Selectul apare pe fundal închis inclusiv în lista derulantă a browserului. */
+.field select { color-scheme: dark; }
+.field select option { color: var(--ink); }
+
+.contact-form .btn { justify-self: start; }
+
+.form-note {
+  min-height: 1.2em;
+  font-size: .875rem;
+  color: var(--lime);
+}
+.form-note-error { color: #ff9b8a; }
 
 .contact-big {
   display: inline-block;
@@ -622,7 +681,8 @@ code {
   .nav-mobile[data-open="true"] { display: flex; }
 
   .project,
-  .about-grid { grid-template-columns: minmax(0, 1fr); }
+  .about-grid,
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .project-alt .project-media { order: 0; }
   .project-media { position: static; }
   .service-list li { grid-template-columns: 2.5rem minmax(0, 1fr); }

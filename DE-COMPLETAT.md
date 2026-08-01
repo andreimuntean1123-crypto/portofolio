@@ -6,24 +6,37 @@ site-ul fie o omite, fie spune clar că urmează.
 
 ---
 
-## 1. Date de contact — blochează publicarea
+## 1. Adresa de e-mail din formular — blochează trimiterea mesajelor
 
-Ai cerut să nu pun niciun nume și nicio adresă până le trimiți. Secțiunea de
-contact afișează acum „Datele de contact se adaugă în curând".
+Secțiunea de contact are acum un formular funcțional: cine îl completează
+scrie metoda lui de contact (e-mail, Telegram sau telefon), alege opțional
+ce serviciu îl interesează și scrie un mesaj. La „Trimite mesajul" i se
+deschide propria aplicație de e-mail, cu totul deja scris, adresat către
+tine — el apasă trimite din aplicația lui, exact ca la orice e-mail.
+
+Asta înseamnă că site-ul nu are nevoie de server propriu sau de un cont la
+un serviciu terț, dar **are nevoie de adresa ta reală** ca destinație.
+Acum, în `assets/js/contact.js`, stă un substituent:
+
+```js
+const CONTACT_EMAIL = 'ADRESA@EXEMPLU.COM';
+```
+
+Cât timp rămâne așa, formularul funcționează vizual — validează, arată
+mesaje — dar la trimitere spune clar că „formularul nu este încă activat",
+în loc să deschidă un e-mail către o adresă care nu există.
 
 De completat:
 
-- [ ] numele afișat (în antet, în subsol și, dacă vrei, în secțiunea „Despre mine");
-- [ ] o metodă reală de contact — e-mail, telefon sau formular;
-- [ ] eventuale profiluri (GitHub, LinkedIn, Instagram, Facebook);
-- [ ] orașul, dacă vrei să apară.
+- [ ] `CONTACT_EMAIL` din `assets/js/contact.js` — singura schimbare
+      necesară înainte de publicare;
+- [ ] numele afișat (în antet, în subsol și, dacă vrei, în secțiunea „Despre mine") — opțional;
+- [ ] eventuale profiluri (GitHub, LinkedIn, Instagram, Facebook) — opțional,
+      se adaugă în blocul comentat `contact-ready` din `index.html`.
 
-**Unde se pun:** în `index.html`, la comentariul `DE COMPLETAT` din secțiunea
-`#contact`. Blocul `contact-ready` este deja scris și comentat — îl decomentezi,
-completezi și ștergi blocul `contact-pending`.
-
-Până atunci, site-ul poate fi publicat și arătat: proiectele au fiecare link
-către site și către codul sursă, deci cineva interesat te poate găsi prin GitHub.
+Până completezi adresa, site-ul poate fi publicat și arătat: proiectele au
+fiecare link către site și către codul sursă, iar formularul spune singur
+vizitatorului că nu e încă activ, în loc să pretindă că a trimis ceva.
 
 ---
 
