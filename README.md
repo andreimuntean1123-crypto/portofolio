@@ -159,8 +159,7 @@ Site-ul este static, deci merge oriunde. Nu are nevoie de build.
 1. GitHub → repo-ul `portofolio` → **Settings** → **Pages**.
 2. *Source*: **Deploy from a branch**.
 3. *Branch*: **main**, folder: **/ (root)** → **Save**.
-4. După aproximativ un minut, site-ul este la
-   `https://andreimuntean1123-crypto.github.io/portofolio/`.
+4. **Activat deja** — vezi mai jos, secțiunea despre domeniul propriu.
 
 Fișierul `.nojekyll` este deja în repo — fără el, GitHub Pages ar putea sări
 peste unele fișiere.
@@ -173,18 +172,27 @@ peste unele fișiere.
    goale.
 4. **Deploy**.
 
-### După publicare
+### Domeniul propriu — narviastudio.com
 
-În `index.html`, actualizează adresa din două locuri, ca previzualizările pe
-WhatsApp, Facebook și Telegram să arate corect:
+Site-ul este pregătit pentru **narviastudio.com**: fișierul `CNAME` din
+rădăcina repo-ului conține deja acest nume, iar `index.html` are adresa
+setată în `<link rel="canonical">` și `<meta property="og:image">`.
 
-```html
-<link rel="canonical" href="ADRESA-TA-REALĂ">
-<meta property="og:image" content="ADRESA-TA-REALĂ/assets/img/og.png">
-```
+Ce mai trebuie făcut, **după** ce domeniul e cumpărat de la un registrator
+(Namecheap, Cloudflare, GoDaddy etc.) — asta e singurul pas care nu poate fi
+automatizat din cod, fiindcă înseamnă bani și date personale:
 
-(`og:image` trebuie să fie o adresă completă, care începe cu `https://` —
-majoritatea rețelelor sociale nu acceptă adrese relative.)
+1. La registrator, în zona de administrare DNS a domeniului, adaugi:
+   - patru înregistrări **A** pentru `@` (domeniul gol), către:
+     `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
+   - o înregistrare **CNAME** pentru `www`, către
+     `andreimuntean1123-crypto.github.io`.
+2. Propagarea DNS durează de la câteva minute până la 24–48 de ore.
+3. Când `narviastudio.com` răspunde, în GitHub → **Settings → Pages** apare
+   automat opțiunea de a bifa **Enforce HTTPS** — o bifezi.
+
+Dacă domeniul ales e altul, actualizezi trei locuri: fișierul `CNAME` și cele
+două etichete din `index.html` (`canonical` și `og:image`).
 
 ---
 

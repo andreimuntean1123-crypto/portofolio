@@ -95,18 +95,26 @@ extern.
 
 ---
 
-## 5. Adresa finală a site-ului
+## 5. Domeniul narviastudio.com — de cumpărat și conectat
 
-După publicare, două etichete din `index.html` trebuie actualizate cu adresa
-reală, altfel previzualizarea pe WhatsApp sau Facebook nu va arăta imaginea:
+Ai ales **narviastudio.com**. Repo-ul e deja pregătit pentru el: fișierul
+`CNAME` din rădăcină conține numele, iar `canonical` și `og:image` din
+`index.html` sunt setate pe `https://narviastudio.com/`.
 
-```html
-<link rel="canonical" href="...">
-<meta property="og:image" content=".../assets/img/og.png">
-```
+Ce nu am putut face eu, fiindcă înseamnă bani și datele tale — un
+registrator cere plată și identitate reale:
 
-Acum au valori care presupun GitHub Pages. Pașii de publicare sunt în
-`README.md`, secțiunea 6.
+- [ ] cumpărat domeniul de la un registrator (Namecheap, Cloudflare, GoDaddy etc.);
+- [ ] adăugat cele patru înregistrări **A** pentru `@` către IP-urile GitHub
+      Pages (`185.199.108/109/110/111.153`);
+- [ ] adăugat o înregistrare **CNAME** pentru `www` către
+      `andreimuntean1123-crypto.github.io`;
+- [ ] bifat **Enforce HTTPS** în Settings → Pages, după ce domeniul răspunde.
+
+Pașii detaliați sunt în `README.md`, secțiunea „Domeniul propriu".
+
+Dacă până la urmă alegi alt nume decât `narviastudio.com`, schimbă-l în trei
+locuri: fișierul `CNAME` și cele două etichete din `index.html`.
 
 ---
 
