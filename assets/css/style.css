@@ -619,6 +619,18 @@ code {
 .field select option { color: var(--ink); }
 
 .contact-form .btn { justify-self: start; }
+.contact-form .btn:disabled { opacity: .6; cursor: wait; }
+
+/* Capcană anti-spam: scoasă din ecran, nu cu display:none — unele filtre
+   de spam ignoră câmpurile ascunse așa, dar tot nu apare niciodată pentru
+   un vizitator care folosește tastatura sau un cititor de ecran. */
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px; height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
 
 .form-note {
   min-height: 1.2em;

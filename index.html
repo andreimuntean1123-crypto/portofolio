@@ -639,13 +639,12 @@
   <!-- ══════════════════════════ CONTACT ══════════════════════════ -->
   <!--
        ┌────────────────────────────────────────────────────────────────┐
-       │  DE COMPLETAT — o singură adresă de schimbat                   │
-       │  Formularul de mai jos nu are server propriu: la trimitere     │
-       │  deschide aplicația de e-mail a vizitatorului, cu mesajul deja │
-       │  scris, adresat la CONTACT_EMAIL din contact.js. Acum acolo    │
-       │  stă un substituent — pune adresa reală înainte de publicare,  │
-       │  altfel mesajele pleacă spre o adresă care nu există.          │
-       │  E singurul loc din site care trebuie modificat.               │
+       │  DE COMPLETAT — o singură cheie de adăugat                     │
+       │  Formularul trimite direct din browser, prin Web3Forms (gratuit,│
+       │  fără server propriu) — mesajul ajunge automat în Gmail-ul tău, │
+       │  fără ca vizitatorul să deschidă vreo aplicație. Are nevoie doar│
+       │  de o cheie de acces gratuită, pusă în assets/js/contact.js.    │
+       │  Vezi README.md, secțiunea „Formularul de contact".            │
        └────────────────────────────────────────────────────────────────┘
   -->
   <section class="contact" id="contact" aria-labelledby="contact-titlu">
@@ -655,12 +654,18 @@
         <h2 class="contact-title" id="contact-titlu">Ai un proiect? <em>Hai să vorbim.</em></h2>
         <p class="contact-lead">
           Scrie-mi cum te pot contacta și câteva cuvinte despre ce ai nevoie.
-          La „Trimite" se deschide aplicația ta de e-mail, cu mesajul deja pregătit —
-          verifici și apeși trimite, ca la orice e-mail obișnuit.
+          Mesajul ajunge direct la mine — n-ai nevoie de nimic altceva deschis.
         </p>
       </div>
 
       <form class="contact-form" id="contact-form" novalidate>
+        <!-- Capcană anti-spam: invizibilă pentru oameni, dar roboții de spam
+             completează orice câmp găsesc. Dacă are conținut, Web3Forms
+             respinge trimiterea. Nu se ascunde cu display:none — unele
+             filtre de spam ignoră câmpurile ascunse așa, de-asta clasa
+             .honeypot de mai jos folosește poziționare în afara ecranului. -->
+        <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
         <div class="field">
           <label for="cf-contact">E-mail, Telegram sau telefon</label>
           <input
@@ -700,8 +705,9 @@
           ></textarea>
         </div>
 
-        <button type="submit" class="btn btn-solid">
-          Trimite mesajul <span class="arrow" aria-hidden="true">↗</span>
+        <button type="submit" class="btn btn-solid" id="cf-submit">
+          <span class="cf-submit-label">Trimite mesajul</span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </button>
 
         <p class="form-note" id="cf-note" role="status" aria-live="polite"></p>
