@@ -1,4 +1,4 @@
-# Portofoliu web
+# Narvia Studio — portofoliu web
 
 Site de portofoliu, într-o singură pagină, în română. Prezintă patru proiecte —
 **PlantDoc**, **Honni AI**, **NextTravelAI** și **Resort Del Sol** — cu problema,
@@ -40,9 +40,10 @@ assets/css/fonts.css       declarațiile de font (fișiere găzduite local)
 assets/js/main.js          meniul de telefon, galeria de capturi, animațiile
 assets/js/contact.js       formularul de contact (mailto, fără server)
 assets/fonts/              Inter Tight și Instrument Serif (.woff2)
-assets/img/                capturile celor patru proiecte + imaginea Open Graph
-assets/favicon.svg         iconița din tab-ul browserului
+assets/img/                capturile celor patru proiecte, logo-ul, imaginea Open Graph
+assets/favicon.svg         iconița din tab-ul browserului — logo-ul Narvia, fundal alb
 .nojekyll                  necesar dacă publici pe GitHub Pages
+CNAME                      domeniul propriu (narviastudio.com), pentru GitHub Pages
 ```
 
 Fiecare fișier are comentarii în română care spun ce face fiecare bucată.
@@ -56,25 +57,24 @@ Fiecare fișier are comentarii în română care spun ce face fiecare bucată.
 Secțiunea de contact are un formular real: e-mail/Telegram/telefon, ce
 serviciu interesează vizitatorul și un mesaj. Nu există server propriu —
 la trimitere se deschide aplicația de e-mail a vizitatorului, cu totul
-deja scris, adresat către tine.
-
-**Singura schimbare obligatorie** e în `assets/js/contact.js`:
-
-```js
-const CONTACT_EMAIL = 'ADRESA@EXEMPLU.COM';
-```
-
-Pune-ți adresa reală acolo. Cât timp rămâne substituentul, formularul
-funcționează vizual, dar la trimitere spune vizitatorului că „formularul
-nu este încă activat", în loc să deschidă un e-mail către o adresă
-inexistentă.
+deja scris, adresat la **narviastudio@gmail.com** (setat în
+`assets/js/contact.js`, constanta `CONTACT_EMAIL`).
 
 Dacă vrei să adaugi și linkuri directe (telefon, GitHub, rețele) lângă
 formular, în `index.html` există blocul comentat `contact-ready`, gata de
 completat.
 
-Dacă vrei și un nume afișat, îl adaugi în antet (`brand-name`) și în subsol
-(`footer-brand`) — în locul textului „Portofoliu web".
+### Marca — logo, nume, culoare
+
+Numele afișat e **Narvia Studio** (în antet, `brand-name`, și în subsol,
+`footer-brand`). Logo-ul — pisica și steaua — e în `assets/img/logo-mark.svg`
+(fără fundal, pentru antet/subsol) și `assets/favicon.svg` (cu fundal alb
+rotunjit, pentru tab-ul browserului).
+
+Logo-ul a fost vectorizat dintr-o captură de ecran a fișierului original —
+vezi `DE-COMPLETAT.md`, secțiunea 5, dacă vrei să-l înlocuiești cu sursa
+exactă mai târziu. Fișierul original rămâne salvat, pentru referință, la
+`assets/img/logo-original.png`.
 
 ### Culorile
 

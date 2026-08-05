@@ -6,41 +6,7 @@ site-ul fie o omite, fie spune clar că urmează.
 
 ---
 
-## 1. Adresa de e-mail din formular — blochează trimiterea mesajelor
-
-Secțiunea de contact are acum un formular funcțional: cine îl completează
-scrie metoda lui de contact (e-mail, Telegram sau telefon), alege opțional
-ce serviciu îl interesează și scrie un mesaj. La „Trimite mesajul" i se
-deschide propria aplicație de e-mail, cu totul deja scris, adresat către
-tine — el apasă trimite din aplicația lui, exact ca la orice e-mail.
-
-Asta înseamnă că site-ul nu are nevoie de server propriu sau de un cont la
-un serviciu terț, dar **are nevoie de adresa ta reală** ca destinație.
-Acum, în `assets/js/contact.js`, stă un substituent:
-
-```js
-const CONTACT_EMAIL = 'ADRESA@EXEMPLU.COM';
-```
-
-Cât timp rămâne așa, formularul funcționează vizual — validează, arată
-mesaje — dar la trimitere spune clar că „formularul nu este încă activat",
-în loc să deschidă un e-mail către o adresă care nu există.
-
-De completat:
-
-- [ ] `CONTACT_EMAIL` din `assets/js/contact.js` — singura schimbare
-      necesară înainte de publicare;
-- [ ] numele afișat (în antet, în subsol și, dacă vrei, în secțiunea „Despre mine") — opțional;
-- [ ] eventuale profiluri (GitHub, LinkedIn, Instagram, Facebook) — opțional,
-      se adaugă în blocul comentat `contact-ready` din `index.html`.
-
-Până completezi adresa, site-ul poate fi publicat și arătat: proiectele au
-fiecare link către site și către codul sursă, iar formularul spune singur
-vizitatorului că nu e încă activ, în loc să pretindă că a trimis ceva.
-
----
-
-## 2. Linkurile publice — de verificat o dată
+## 1. Linkurile publice — de verificat o dată
 
 Adresele de mai jos sunt cele pe care le-ai trecut tu ca „homepage" la fiecare
 repo de pe GitHub. Nu le-am putut deschide din mediul în care am lucrat (rețeaua
@@ -64,7 +30,7 @@ Linkurile către GitHub sunt verificate — toate cele patru repo-uri sunt publi
 
 ---
 
-## 3. Numele proiectului „PlantDoc"
+## 2. Numele proiectului „PlantDoc"
 
 În brief l-ai numit **PlantDoca**. În aplicație, peste tot — titlul paginii,
 sigla, textele — apare **PlantDoc**. Am folosit numele din aplicație, ca să
@@ -76,7 +42,7 @@ corespundă cu ce vede vizitatorul când apasă pe link.
 
 ---
 
-## 4. Capturile pentru NextTravelAI
+## 3. Capturile pentru NextTravelAI
 
 Cele patru capturi ale acestui proiect arată planificarea, calculatorul de buget,
 agentul AI și versiunea de telefon — **nu pagina principală**.
@@ -95,7 +61,7 @@ extern.
 
 ---
 
-## 5. Domeniul narviastudio.com — de cumpărat și conectat
+## 4. Domeniul narviastudio.com — de cumpărat și conectat
 
 Ai ales **narviastudio.com**. Repo-ul e deja pregătit pentru el: fișierul
 `CNAME` din rădăcină conține numele, iar `canonical` și `og:image` din
@@ -118,14 +84,37 @@ locuri: fișierul `CNAME` și cele două etichete din `index.html`.
 
 ---
 
+## 5. Logo-ul — funcționează, dar dintr-o captură de ecran
+
+Mi-ai trimis logo-ul de trei ori ca imagine lipită în conversație, care nu
+ajunge niciodată pe disc ca fișier (o limitare a interfeței de chat, nu ceva
+greșit din partea ta). A funcționat abia când l-ai încărcat direct pe GitHub,
+prin „Add file → Upload files" — dar fișierul care a ajuns așa
+(`Captură de ecran din 2026-08-05...png`) e tot o **captură de ecran** a
+logo-ului, nu fișierul sursă original (de exemplu un export direct dintr-un
+program de design, la rezoluție mai mare și fără nicio recompresie).
+
+Din captura asta am vectorizat silueta exact așa cum e — pisica și steaua,
+negru plin, fără ochi, linii sau text — și am folosit-o peste tot:
+
+- `assets/img/logo-mark.svg` — marca, fără fundal, pentru antet și subsol;
+- `assets/favicon.svg` — aceeași marcă, cu fundal alb rotunjit;
+- `assets/img/og.png` — imaginea Open Graph, regenerată cu marca și „Narvia Studio";
+- `assets/img/logo-original.png` — captura originală, păstrată ca referință.
+
+Rezultatul e curat și lizibil la orice dimensiune (verificat la 32px, 48px,
+96px). Dacă ai la un moment dat fișierul sursă real (mai ales dacă are un
+contur puțin diferit din cauza compresiei capturii de ecran), încarcă-l tot
+prin GitHub → „Add file → Upload files", în `assets/img/`, cu numele
+`logo-original-sursa.png` — spune-mi și refac vectorizarea de la el.
+
+---
+
 ## 6. Lucruri opționale, dacă vrei să mergi mai departe
 
 - [ ] Un CV descărcabil în PDF.
 - [ ] Pagini separate pentru fiecare studiu de caz (acum totul e într-o pagină).
 - [ ] O variantă în engleză sau rusă a portofoliului.
-- [ ] Un formular de contact real (Formspree sau Netlify Forms funcționează pe
-      site-uri statice, fără server propriu).
-- [ ] Un domeniu propriu, în loc de subdomeniul gratuit.
 
 ---
 
@@ -137,5 +126,6 @@ Ca să fie clar ce e deja acoperit:
 - textele studiilor de caz — problemă, soluție, funcții, tehnologii, contribuție,
   stare, îmbunătățiri;
 - verificarea pe desktop și pe telefon, fără erori și fără derulare orizontală;
-- titlu, descriere, favicon și imagine Open Graph;
+- titlu, descriere, favicon și imagine Open Graph — toate cu marca Narvia Studio;
+- formularul de contact, funcțional, cu adresa reală narviastudio@gmail.com;
 - instrucțiunile de publicare.

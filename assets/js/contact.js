@@ -7,14 +7,11 @@
    CONTACT_EMAIL de mai jos. Vizitatorul vede exact ce trimite și
    apasă el însuși „Trimite" din aplicația lui — nimic nu pleacă în
    tăcere, nicio cheie API, niciun serviciu terț.
-
-   ÎNAINTE DE PUBLICARE: schimbă CONTACT_EMAIL cu adresa reală.
    ============================================================ */
 (function () {
   'use strict';
 
-  // TODO: înlocuiește cu adresa reală înainte de publicare.
-  const CONTACT_EMAIL = 'ADRESA@EXEMPLU.COM';
+  const CONTACT_EMAIL = 'narviastudio@gmail.com';
 
   const form = document.getElementById('contact-form');
   if (!form) return;
@@ -39,16 +36,6 @@
     if (!contact || !message) {
       showNote('Completează cel puțin metoda de contact și mesajul.', true);
       (contact ? messageField : contactField).focus();
-      return;
-    }
-
-    if (CONTACT_EMAIL.includes('EXEMPLU')) {
-      // Site-ul proprietarului nu a fost încă publicat cu o adresă reală —
-      // spunem asta direct, în loc să deschidem un e-mail care nu ajunge nicăieri.
-      showNote(
-        'Formularul nu este încă activat — adresa de contact urmează să fie adăugată.',
-        true,
-      );
       return;
     }
 
