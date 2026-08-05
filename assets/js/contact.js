@@ -8,19 +8,13 @@
 
    Cheia de acces NU e o parolă: e făcută să stea vizibilă în codul din
    browser, la fel ca orice adresă de site. Ea doar spune „acest mesaj e
-   pentru contul X" — nu dă acces la nimic altceva.
-
-   ÎNAINTE DE PUBLICARE — un singur pas:
-     1. Deschide https://web3forms.com
-     2. Introduci adresa narviastudio@gmail.com
-     3. Primești pe e-mail o cheie de acces (gratuit, fără cont de creat)
-     4. O pui mai jos, în ACCESS_KEY
+   pentru contul X" — nu dă acces la nimic altceva. Cheia asta e legată
+   de contul narviastudio@gmail.com de pe web3forms.com.
    ============================================================ */
 (function () {
   'use strict';
 
-  // TODO: înlocuiește cu cheia primită de la web3forms.com
-  const ACCESS_KEY = 'CHEIE-WEB3FORMS-LIPSA';
+  const ACCESS_KEY = '8459d6ed-afa0-4966-8b90-00bb1f008ccd';
 
   const ENDPOINT = 'https://api.web3forms.com/submit';
 

@@ -59,26 +59,24 @@ serviciu interesează vizitatorul și un mesaj. Trimite direct din browser,
 prin [Web3Forms](https://web3forms.com) — un releu gratuit, fără server
 propriu de administrat — iar mesajul ajunge automat ca e-mail obișnuit la
 **narviastudio@gmail.com**, fără ca vizitatorul să deschidă vreo aplicație.
-
-**Singurul pas rămas, înainte de publicare:**
-
-1. Deschizi <https://web3forms.com>
-2. Introduci adresa `narviastudio@gmail.com`
-3. Primești pe e-mail o cheie de acces (gratuit, fără parolă de creat)
-4. O pui în `assets/js/contact.js`, în locul substituentului:
-
-```js
-const ACCESS_KEY = 'CHEIE-WEB3FORMS-LIPSA';
-```
+Este activ — cheia de acces e deja pusă în `assets/js/contact.js`.
 
 Cheia nu e un secret care trebuie ascuns — e făcută să stea vizibilă în
 codul din browser, la fel ca orice adresă de site; doar spune cărui cont
-îi ajunge mesajul. Cât timp rămâne substituentul, formularul spune clar
-„nu este încă activat", în loc să încerce o cerere care oricum ar eșua.
+îi ajunge mesajul. Dacă vrei vreodată să schimbi contul de destinație,
+faci un formular nou pe web3forms.com și înlocuiești valoarea lui
+`ACCESS_KEY`.
 
 Formularul are și o capcană anti-spam invizibilă (`botcheck`) — completată
 automat de roboți, niciodată de un vizitator real, oprește trimiterea
 înainte să ajungă la Web3Forms.
+
+**Notă despre verificare:** mediul în care am construit site-ul nu are
+acces la `api.web3forms.com` (rețeaua e limitată la câteva servicii), deci
+n-am putut confirma o livrare reală în Gmail. Codul e testat cu răspunsuri
+simulate — payload corect, succes, eroare, capcana anti-spam — dar
+verifică o dată, tu, pe site-ul publicat: completează formularul și confirmă
+că mesajul chiar ajunge în narviastudio@gmail.com.
 
 Dacă vrei să adaugi și linkuri directe (telefon, GitHub, rețele) lângă
 formular, în `index.html` există blocul comentat `contact-ready`, gata de
