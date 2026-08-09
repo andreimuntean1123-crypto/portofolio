@@ -14,18 +14,27 @@
 
 /* ---------- 1. Variabile și reset ---------- */
 :root {
-  /* Paleta cerută în brief */
-  --cream:      #FAF8F2;
-  --ink:        #151713;
-  --gray:       #898C82;   /* linii subțiri și text mare decorativ */
-  --lime:       #D9F24F;
+  /* Paletă alb-negru — fiecare valoare de mai jos are R=G=B (gri pur sau
+     alb/negru pur), fără nicio urmă de culoare. Cerută ulterior, ca să se
+     potrivească cu logo-ul Narvia (negru pe alb). Paleta inițială din brief
+     avea un fundal crem cald și un accent verde-lime; le-am păstrat doar
+     ca luminozitate — #FAF8F2 și #151713 erau deja aproape alb/negru,
+     eliminarea nuanței calde n-a schimbat contrastele, doar culoarea. */
+  --white:      #FAFAFA;
+  --black:      #121212;
+  --gray:       #8A8A8A;   /* linii subțiri și text mare decorativ */
 
   /* Variante derivate, pentru contrast suficient la text mic
-     (#898C82 pe crem are raport 3.2:1 — prea puțin pentru paragrafe). */
-  --gray-text:  #5F6259;   /* 5.8:1 pe crem  — text secundar */
-  --gray-onink: #A9ACA1;   /* 7.4:1 pe ink   — text secundar pe fundal închis */
-  --line:       #E2DFD5;
-  --line-dark:  #2C2F28;
+     (#8A8A8A pe alb are raport 3.2:1 — prea puțin pentru paragrafe). */
+  --gray-text:    #5C5C5C;   /* 6.1:1 pe alb   — text secundar */
+  --gray-onblack: #ABABAB;   /* 8.7:1 pe negru — text secundar pe fundal închis */
+  --line:       #E3E3E3;
+  --line-dark:  #2B2B2B;
+
+  /* Accentul pe fundal negru — înlocuiește vechiul verde-lime. Pe fundal
+     alb nu există un „accent”: interacțiunile se disting prin inversare
+     (alb ↔ negru), nu printr-o a treia culoare. */
+  --pop:        #FFFFFF;
 
   --shell:      1240px;
   --gap:        clamp(1.25rem, 4vw, 2.5rem);
@@ -46,8 +55,8 @@ html {
 
 body {
   margin: 0;
-  background: var(--cream);
-  color: var(--ink);
+  background: var(--white);
+  color: var(--black);
   font-family: var(--font-sans);
   font-size: 1rem;
   line-height: 1.6;
@@ -64,7 +73,7 @@ ul, ol { padding: 0; list-style: none; }
 code {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: .875em;
-  background: rgba(21, 23, 19, .06);
+  background: rgba(18, 18, 18, .06);
   padding: .1em .38em;
   border-radius: .25em;
 }
@@ -82,7 +91,7 @@ code {
 
 .skip-link {
   position: absolute; left: 1rem; top: -4rem; z-index: 100;
-  background: var(--ink); color: var(--cream);
+  background: var(--black); color: var(--white);
   padding: .7rem 1.1rem; border-radius: 999px;
   font-size: .875rem; font-weight: 600; text-decoration: none;
   transition: top .2s var(--ease);
@@ -91,12 +100,12 @@ code {
 
 /* Inel de focalizare vizibil peste tot — navigarea cu tastatura trebuie să se vadă. */
 :focus-visible {
-  outline: 2px solid var(--ink);
+  outline: 2px solid var(--black);
   outline-offset: 3px;
   border-radius: 4px;
 }
 .projects :focus-visible,
-.contact  :focus-visible { outline-color: var(--lime); }
+.contact  :focus-visible { outline-color: var(--pop); }
 
 /* ---------- 2. Elemente comune ---------- */
 .eyebrow {
@@ -108,7 +117,7 @@ code {
   margin-bottom: 1.25rem;
 }
 .projects .eyebrow,
-.contact  .eyebrow { color: var(--gray-onink); }
+.contact  .eyebrow { color: var(--gray-onblack); }
 
 .section-title {
   font-size: clamp(2.1rem, 5.6vw, 4.1rem);
@@ -125,7 +134,7 @@ code {
 
 .section-head { margin-bottom: clamp(3rem, 7vw, 5.5rem); }
 .section-note {
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
   max-width: 46ch;
   margin-top: 1.5rem;
   font-size: 1.0625rem;
@@ -136,7 +145,7 @@ code {
   font-weight: 600;
   letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
   margin: 2rem 0 .85rem;
 }
 
@@ -153,14 +162,24 @@ code {
 }
 .btn-sm { padding: .6rem 1.15rem; font-size: .875rem; }
 
-.btn-solid  { background: var(--ink); color: var(--cream); }
-.btn-solid:hover { background: var(--lime); color: var(--ink); transform: translateY(-2px); }
+/* Fără un al treilea ton, hover-ul pe fundal alb se distinge prin
+   inversare (negru → alb), nu prin culoare. Bordura e obligatorie la
+   hover — altfel butonul alb s-ar pierde în fundalul alb al paginii. */
+.btn-solid  { background: var(--black); color: var(--white); }
+.btn-solid:hover {
+  background: var(--white); color: var(--black);
+  border-color: var(--black);
+  transform: translateY(-2px);
+}
 
-.btn-outline { border-color: var(--ink); color: var(--ink); }
-.btn-outline:hover { background: var(--ink); color: var(--cream); transform: translateY(-2px); }
+.btn-outline { border-color: var(--black); color: var(--black); }
+.btn-outline:hover { background: var(--black); color: var(--white); transform: translateY(-2px); }
 
-.projects .btn-solid { background: var(--lime); color: var(--ink); }
-.projects .btn-solid:hover { background: var(--cream); }
+/* Pe fundal negru (secțiunea Proiecte), butonul implicit e deja alb —
+   hover-ul se distinge printr-un gri deschis, ca inversarea să nu
+   dispară în propriul fundal alb pe alb. */
+.projects .btn-solid { background: var(--pop); color: var(--black); }
+.projects .btn-solid:hover { background: var(--gray-onblack); }
 
 .arrow { display: inline-block; transition: transform .25s var(--ease); }
 .btn:hover .arrow, .link-plain:hover .arrow { transform: translate(2px, -2px); }
@@ -183,14 +202,14 @@ code {
 }
 .pill-dot {
   width: .5rem; height: .5rem; border-radius: 50%;
-  background: var(--lime);
-  box-shadow: 0 0 0 3px rgba(217, 242, 79, .28);
+  background: var(--black);
+  box-shadow: 0 0 0 3px rgba(18, 18, 18, .16);
 }
 
 /* ---------- 3. Antet și navigare ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
-  background: rgba(250, 248, 242, .82);
+  background: rgba(250, 250, 250, .82);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid transparent;
@@ -199,7 +218,7 @@ code {
 /* Odată ce pagina a fost derulată, antetul devine opac: peste secțiunile
    închise, un fundal semi-transparent ar lăsa textul de dedesubt să se vadă. */
 .site-header.is-stuck {
-  background: var(--cream);
+  background: var(--white);
   border-bottom-color: var(--line);
 }
 
@@ -232,7 +251,7 @@ code {
   font-size: .9375rem; text-decoration: none; color: var(--gray-text);
   transition: color .2s var(--ease);
 }
-.nav-desktop > a:not(.btn):hover { color: var(--ink); }
+.nav-desktop > a:not(.btn):hover { color: var(--black); }
 
 .nav-toggle {
   display: none;
@@ -243,7 +262,7 @@ code {
 }
 .nav-toggle-bars { display: block; width: 1.05rem; }
 .nav-toggle-bars i {
-  display: block; height: 1.5px; background: var(--ink);
+  display: block; height: 1.5px; background: var(--black);
   transition: transform .3s var(--ease), opacity .3s var(--ease);
 }
 .nav-toggle-bars i + i { margin-top: 5px; }
@@ -309,13 +328,13 @@ code {
 
 /* ---------- 5. Proiecte ---------- */
 .projects {
-  background: var(--ink);
-  color: var(--cream);
+  background: var(--black);
+  color: var(--white);
   padding: clamp(4.5rem, 11vw, 8.5rem) 0 clamp(4rem, 10vw, 7.5rem);
   border-radius: clamp(1.5rem, 4vw, 2.5rem) clamp(1.5rem, 4vw, 2.5rem) 0 0;
 }
-.projects .section-title { color: var(--cream); }
-.projects .section-title em { color: var(--gray-onink); }
+.projects .section-title { color: var(--white); }
+.projects .section-title em { color: var(--gray-onblack); }
 
 .project {
   display: grid;
@@ -334,7 +353,7 @@ code {
   margin: 0;
   border-radius: 1rem;
   overflow: hidden;
-  background: #22251F;
+  background: #202020;
   border: 1px solid var(--line-dark);
 }
 .shot img {
@@ -363,8 +382,8 @@ code {
   cursor: pointer; color: inherit;
   transition: border-color .25s var(--ease), transform .25s var(--ease);
 }
-.thumbs button:hover { transform: translateY(-2px); border-color: var(--gray-onink); }
-.thumbs button[aria-selected="true"] { border-color: var(--lime); }
+.thumbs button:hover { transform: translateY(-2px); border-color: var(--gray-onblack); }
+.thumbs button[aria-selected="true"] { border-color: var(--pop); }
 .thumbs img {
   width: 100%; aspect-ratio: 16 / 10;
   object-fit: cover; object-position: top center;
@@ -374,27 +393,27 @@ code {
   padding: .4rem .3rem;
   font-size: .6875rem; font-weight: 600;
   letter-spacing: .06em; text-transform: uppercase;
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
   text-align: center;
 }
-.thumbs button[aria-selected="true"] span { color: var(--lime); }
+.thumbs button[aria-selected="true"] span { color: var(--pop); }
 
 .project-index {
   display: flex; flex-wrap: wrap; align-items: center; gap: .85rem;
   font-size: .75rem; font-weight: 600;
   letter-spacing: .14em; text-transform: uppercase;
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
   margin-bottom: 1.5rem;
 }
-.project-index span { color: var(--lime); }
+.project-index span { color: var(--pop); }
 .project-index b {
   font-weight: 600;
   padding: .25rem .65rem;
   border: 1px solid var(--line-dark);
   border-radius: 999px;
-  color: var(--cream);
+  color: var(--white);
 }
-.project-index b.b-warn { border-color: var(--lime); color: var(--lime); }
+.project-index b.b-warn { border-color: var(--pop); color: var(--pop); }
 
 .project-title {
   font-size: clamp(2.4rem, 6vw, 4rem);
@@ -404,36 +423,36 @@ code {
   font-family: var(--font-serif);
   font-style: italic;
   font-size: clamp(1.25rem, 2.6vw, 1.75rem);
-  color: var(--lime);
+  color: var(--pop);
   margin-top: .65rem;
   line-height: 1.25;
 }
 .project-intro {
   margin-top: 1.5rem;
   font-size: 1.0625rem;
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
   max-width: 52ch;
 }
 
 .callout {
   margin-top: 1.5rem;
   padding: 1rem 1.15rem;
-  border-left: 2px solid var(--lime);
-  background: rgba(217, 242, 79, .06);
+  border-left: 2px solid var(--pop);
+  background: rgba(255, 255, 255, .06);
   border-radius: 0 .5rem .5rem 0;
   font-size: .9375rem;
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
 }
-.callout strong { color: var(--cream); }
+.callout strong { color: var(--white); }
 
 .facts { margin-top: 2rem; display: grid; gap: 1.5rem; }
 .facts dt {
   font-size: .75rem; font-weight: 600;
   letter-spacing: .14em; text-transform: uppercase;
-  color: var(--lime);
+  color: var(--pop);
   margin-bottom: .45rem;
 }
-.facts dd { margin: 0; color: var(--gray-onink); max-width: 54ch; }
+.facts dd { margin: 0; color: var(--gray-onblack); max-width: 54ch; }
 
 .chips { display: flex; flex-wrap: wrap; gap: .45rem; }
 .chips li {
@@ -441,12 +460,12 @@ code {
   padding: .4rem .8rem;
   border: 1px solid var(--line-dark);
   border-radius: 999px;
-  color: var(--cream);
+  color: var(--white);
 }
-.chips-tech li { color: var(--gray-onink); border-style: dashed; }
+.chips-tech li { color: var(--gray-onblack); border-style: dashed; }
 
 .split { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0 2rem; }
-.split p { color: var(--gray-onink); font-size: .9375rem; }
+.split p { color: var(--gray-onblack); font-size: .9375rem; }
 
 .status {
   display: inline-block;
@@ -457,21 +476,21 @@ code {
   margin-right: .5rem;
   vertical-align: 1px;
 }
-.status-live { background: var(--lime); color: var(--ink); }
-.status-demo { border: 1px solid var(--gray-onink); color: var(--gray-onink); }
+.status-live { background: var(--pop); color: var(--black); }
+.status-demo { border: 1px solid var(--gray-onblack); color: var(--gray-onblack); }
 
 .list-arrow { display: grid; gap: .6rem; }
 .list-arrow li {
   position: relative;
   padding-left: 1.4rem;
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
   font-size: .9375rem;
   max-width: 56ch;
 }
 .list-arrow li::before {
   content: "→";
   position: absolute; left: 0; top: 0;
-  color: var(--lime);
+  color: var(--pop);
 }
 
 .project-links {
@@ -504,14 +523,14 @@ code {
 .about-points li { color: var(--gray-text); max-width: 52ch; }
 .about-points b {
   display: block;
-  color: var(--ink);
+  color: var(--black);
   font-size: .75rem; font-weight: 600;
   letter-spacing: .14em; text-transform: uppercase;
   margin-bottom: .4rem;
 }
 
 .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); }
-.steps li { border-top: 1px solid var(--ink); padding-top: 1.5rem; }
+.steps li { border-top: 1px solid var(--black); padding-top: 1.5rem; }
 .step-num {
   display: block;
   font-family: var(--font-serif); font-style: italic;
@@ -529,11 +548,14 @@ code {
   column-gap: clamp(1.5rem, 4vw, 3rem);
 }
 .service-list li {
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid var(--black);
   padding: 1.5rem 0 2rem;
-  transition: border-color .3s var(--ease);
+  transition: border-top-width .2s var(--ease);
 }
-.service-list li:hover { border-top-color: var(--lime); }
+/* Fără o a treia culoare disponibilă pe fundal alb, hover-ul se simte
+   prin îngroșarea liniei, nu prin schimbarea culorii — o bordură albă
+   ar dispărea pur și simplu în fundalul alb al paginii. */
+.service-list li:hover { border-top-width: 3px; }
 .service-num {
   display: block;
   font-size: .75rem; font-weight: 600;
@@ -545,13 +567,13 @@ code {
 
 /* ---------- 7. Contact și subsol ---------- */
 .contact {
-  background: var(--ink);
-  color: var(--cream);
+  background: var(--black);
+  color: var(--white);
   border-radius: clamp(1.5rem, 4vw, 2.5rem) clamp(1.5rem, 4vw, 2.5rem) 0 0;
   padding: clamp(4.5rem, 11vw, 8rem) 0 clamp(4rem, 9vw, 6.5rem);
 }
-.contact .btn-solid { background: var(--lime); color: var(--ink); }
-.contact .btn-solid:hover { background: var(--cream); }
+.contact .btn-solid { background: var(--pop); color: var(--black); }
+.contact .btn-solid:hover { background: var(--gray-onblack); }
 
 .contact-grid {
   display: grid;
@@ -567,12 +589,12 @@ code {
 }
 .contact-title em {
   font-family: var(--font-serif); font-style: italic;
-  font-weight: 400; color: var(--lime);
+  font-weight: 400; color: var(--pop);
 }
 .contact-lead {
   margin-top: 1.75rem;
   font-size: 1.0625rem;
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
   max-width: 42ch;
 }
 
@@ -583,7 +605,7 @@ code {
 .field label {
   font-size: .75rem; font-weight: 600;
   letter-spacing: .1em; text-transform: uppercase;
-  color: var(--gray-onink);
+  color: var(--gray-onblack);
 }
 
 .field input,
@@ -591,7 +613,7 @@ code {
 .field textarea {
   font: inherit;
   font-size: .9375rem;
-  color: var(--cream);
+  color: var(--white);
   background: rgba(255, 255, 255, .05);
   border: 1px solid var(--line-dark);
   border-radius: .75rem;
@@ -600,23 +622,23 @@ code {
 }
 .field textarea { resize: vertical; min-height: 6rem; }
 .field input::placeholder,
-.field textarea::placeholder { color: var(--gray-onink); opacity: .8; }
+.field textarea::placeholder { color: var(--gray-onblack); opacity: .8; }
 
 .field input:hover,
 .field select:hover,
-.field textarea:hover { border-color: var(--gray-onink); }
+.field textarea:hover { border-color: var(--gray-onblack); }
 
 .field input:focus-visible,
 .field select:focus-visible,
 .field textarea:focus-visible {
   outline: none;
-  border-color: var(--lime);
+  border-color: var(--pop);
   background: rgba(255, 255, 255, .08);
 }
 
 /* Selectul apare pe fundal închis inclusiv în lista derulantă a browserului. */
 .field select { color-scheme: dark; }
-.field select option { color: var(--ink); }
+.field select option { color: var(--black); }
 
 .contact-form .btn { justify-self: start; }
 .contact-form .btn:disabled { opacity: .6; cursor: wait; }
@@ -635,7 +657,7 @@ code {
 .form-note {
   min-height: 1.2em;
   font-size: .875rem;
-  color: var(--lime);
+  color: var(--pop);
 }
 .form-note-error { color: #ff9b8a; }
 
@@ -645,16 +667,16 @@ code {
   font-size: clamp(1.5rem, 4vw, 2.75rem);
   font-weight: 600;
   text-decoration: none;
-  border-bottom: 2px solid var(--lime);
+  border-bottom: 2px solid var(--pop);
   padding-bottom: .25rem;
   word-break: break-word;
 }
 .contact-links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem; }
-.contact-links a { color: var(--gray-onink); text-decoration: none; border-bottom: 1px solid currentColor; }
+.contact-links a { color: var(--gray-onblack); text-decoration: none; border-bottom: 1px solid currentColor; }
 
 .site-footer {
-  background: var(--ink);
-  color: var(--gray-onink);
+  background: var(--black);
+  color: var(--gray-onblack);
   padding: 0 0 2.5rem;
   font-size: .8125rem;
 }
@@ -666,7 +688,7 @@ code {
 }
 .footer-brand {
   display: inline-flex; align-items: center; gap: .6rem;
-  color: var(--cream); font-weight: 600;
+  color: var(--white); font-weight: 600;
 }
 .footer-brand .brand-mark {
   width: 2rem; height: 2rem;

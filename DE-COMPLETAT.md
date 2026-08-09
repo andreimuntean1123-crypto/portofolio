@@ -84,29 +84,30 @@ locuri: fișierul `CNAME` și cele două etichete din `index.html`.
 
 ---
 
-## 5. Logo-ul — funcționează, dar dintr-o captură de ecran
+## 5. Logo-ul — actualizat, funcționează, dar tot dintr-o captură de ecran
 
-Mi-ai trimis logo-ul de trei ori ca imagine lipită în conversație, care nu
-ajunge niciodată pe disc ca fișier (o limitare a interfeței de chat, nu ceva
-greșit din partea ta). A funcționat abia când l-ai încărcat direct pe GitHub,
-prin „Add file → Upload files" — dar fișierul care a ajuns așa
-(`Captură de ecran din 2026-08-05...png`) e tot o **captură de ecran** a
-logo-ului, nu fișierul sursă original (de exemplu un export direct dintr-un
-program de design, la rezoluție mai mare și fără nicio recompresie).
+Pe 9 august ai încărcat pe GitHub, prin „Add file → Upload files", două
+capturi noi cu logo-ul — de data asta o siluetă mai simplă și mai clară:
+cap de pisică/vulpe, cu o steluță cu patru colțuri deasupra, într-o variantă
+negru-pe-alb și una alb-pe-negru. Am vectorizat-o din nou (aceeași metodă:
+decupare, aducere la pătrat, transformare în contur) și am înlocuit peste tot
+logo-ul mai vechi:
 
-Din captura asta am vectorizat silueta exact așa cum e — pisica și steaua,
-negru plin, fără ochi, linii sau text — și am folosit-o peste tot:
-
-- `assets/img/logo-mark.svg` — marca, fără fundal, pentru antet și subsol;
+- `assets/img/logo-mark.svg` — marca nouă, fără fundal, pentru antet și subsol;
 - `assets/favicon.svg` — aceeași marcă, cu fundal alb rotunjit;
-- `assets/img/og.png` — imaginea Open Graph, regenerată cu marca și „Narvia Studio";
-- `assets/img/logo-original.png` — captura originală, păstrată ca referință.
+- `assets/img/og.png` — imaginea Open Graph, regenerată cu marca nouă;
+- `assets/img/logo-original.png` — captura originală (varianta negru-pe-alb),
+  păstrată ca referință.
 
 Rezultatul e curat și lizibil la orice dimensiune (verificat la 32px, 48px,
-96px). Dacă ai la un moment dat fișierul sursă real (mai ales dacă are un
-contur puțin diferit din cauza compresiei capturii de ecran), încarcă-l tot
-prin GitHub → „Add file → Upload files", în `assets/img/`, cu numele
-`logo-original-sursa.png` — spune-mi și refac vectorizarea de la el.
+96px, plus în antet și subsol pe toate lățimile testate).
+
+Ca și înainte: fișierul rămâne o **captură de ecran**, nu exportul sursă
+dintr-un program de design (la rezoluție mai mare, fără nicio recompresie).
+Dacă ajungi să ai și fișierul sursă, încarcă-l tot prin GitHub → „Add file →
+Upload files", în `assets/img/`, cu numele `logo-original-sursa.png` —
+spune-mi și refac vectorizarea de la el, deși la calitatea capturilor primite
+acum diferența ar fi greu de observat.
 
 ---
 

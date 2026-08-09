@@ -96,22 +96,29 @@ exactă mai târziu. Fișierul original rămâne salvat, pentru referință, la
 
 ### Culorile
 
-Toate stau la începutul fișierului `assets/css/style.css`, în blocul `:root`:
+Tema e alb-negru — fiecare valoare de mai jos e gri pur sau alb/negru pur
+(R=G=B, fără nicio urmă de culoare), ca să se potrivească cu logo-ul Narvia
+(negru pe alb). Toate stau la începutul fișierului `assets/css/style.css`,
+în blocul `:root`:
 
-| Variabilă      | Valoare   | Unde se folosește                        |
-| -------------- | --------- | ---------------------------------------- |
-| `--cream`      | `#FAF8F2` | fundalul principal                       |
-| `--ink`        | `#151713` | textul și secțiunile închise             |
-| `--gray`       | `#898C82` | linii subțiri și titlurile mari în italic |
-| `--lime`       | `#D9F24F` | accentul                                 |
-| `--gray-text`  | `#5F6259` | text secundar pe fundal deschis          |
-| `--gray-onink` | `#A9ACA1` | text secundar pe fundal închis           |
+| Variabilă        | Valoare   | Unde se folosește                         |
+| ---------------- | --------- | ------------------------------------------ |
+| `--white`        | `#FAFAFA` | fundalul principal                        |
+| `--black`        | `#121212` | textul și secțiunile închise              |
+| `--gray`         | `#8A8A8A` | linii subțiri și titlurile mari în italic |
+| `--pop`          | `#FFFFFF` | accentul, folosit doar pe fundal negru    |
+| `--gray-text`    | `#5C5C5C` | text secundar pe fundal deschis           |
+| `--gray-onblack` | `#ABABAB` | text secundar pe fundal închis            |
 
-`--gray-text` și `--gray-onink` există dintr-un motiv practic: `#898C82` pe crem
-are un contrast de doar 3,2:1, prea puțin pentru paragrafe (norma este 4,5:1).
-Nuanțele derivate ajung la 5,8:1, respectiv 7,4:1, deci textul rămâne lizibil
-inclusiv pentru cineva cu vedere slabă. `#898C82` rămâne folosit acolo unde e
-potrivit: linii și titluri mari, unde pragul este 3:1.
+`--gray-text` și `--gray-onblack` există dintr-un motiv practic: `#8A8A8A` pe
+alb are un contrast prea mic pentru paragrafe (norma este 4,5:1). Nuanțele
+derivate rezolvă asta, deci textul rămâne lizibil inclusiv pentru cineva cu
+vedere slabă. `#8A8A8A` rămâne folosit acolo unde e potrivit: linii și
+titluri mari, unde pragul este 3:1.
+
+Paleta inițială din brief avea un fundal crem cald (`#FAF8F2`) și un accent
+verde-lime (`#D9F24F`); trecerea la alb-negru a păstrat aceleași niveluri de
+luminozitate și contrast — doar culoarea a fost scoasă.
 
 ### Textele proiectelor
 
