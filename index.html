@@ -31,12 +31,12 @@
 </head>
 
 <body>
-<a class="skip-link" href="#proiecte">Sari la proiecte</a>
+<a class="skip-link" href="#proiecte" data-i18n="skip.toProjects">Sari la proiecte</a>
 
 <!-- ══════════════════════════ ANTET ══════════════════════════ -->
 <header class="site-header" id="site-header">
   <div class="shell header-inner">
-    <a class="brand" href="#top" aria-label="Narvia Studio — începutul paginii">
+    <a class="brand" href="#top" aria-label="Narvia Studio — începutul paginii" data-i18n-attr="aria-label:brand.ariaLabel">
       <span class="brand-mark" aria-hidden="true">
         <img src="assets/img/logo-mark.svg" alt="" width="40" height="40" loading="eager" decoding="async">
       </span>
@@ -44,11 +44,16 @@
     </a>
 
     <nav class="nav-desktop" aria-label="Navigare principală">
-      <a href="#proiecte">Proiecte</a>
-      <a href="#despre">Despre mine</a>
-      <a href="#proces">Proces</a>
-      <a href="#servicii">Servicii</a>
-      <a class="btn btn-outline btn-sm" href="#contact">Hai să vorbim <span class="arrow" aria-hidden="true">↗</span></a>
+      <a href="#proiecte" data-i18n="nav.projects">Proiecte</a>
+      <a href="#despre" data-i18n="nav.about">Despre mine</a>
+      <a href="#proces" data-i18n="nav.process">Proces</a>
+      <a href="#servicii" data-i18n="nav.services">Servicii</a>
+      <a class="btn btn-outline btn-sm" href="#contact"><span data-i18n="cta.talk">Hai să vorbim</span> <span class="arrow" aria-hidden="true">↗</span></a>
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.switchAria">
+        <button type="button" data-lang-btn="ro" aria-pressed="true">RO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        <button type="button" data-lang-btn="ru" aria-pressed="false">RU</button>
+      </div>
     </nav>
 
     <button class="nav-toggle" id="nav-toggle" type="button"
@@ -59,11 +64,16 @@
   </div>
 
   <nav class="nav-mobile" id="nav-mobile" aria-label="Navigare mobilă" hidden>
-    <a href="#proiecte">Proiecte</a>
-    <a href="#despre">Despre mine</a>
-    <a href="#proces">Proces</a>
-    <a href="#servicii">Servicii</a>
-    <a href="#contact">Contact</a>
+    <a href="#proiecte" data-i18n="nav.projects">Proiecte</a>
+    <a href="#despre" data-i18n="nav.about">Despre mine</a>
+    <a href="#proces" data-i18n="nav.process">Proces</a>
+    <a href="#servicii" data-i18n="nav.services">Servicii</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+    <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.switchAria">
+      <button type="button" data-lang-btn="ro" aria-pressed="true">RO</button>
+      <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang-btn="ru" aria-pressed="false">RU</button>
+    </div>
   </nav>
 </header>
 
@@ -72,29 +82,29 @@
   <!-- ══════════════════════════ PRIMA SECȚIUNE ══════════════════════════ -->
   <section class="hero">
     <div class="shell">
-      <p class="pill reveal"><span class="pill-dot" aria-hidden="true"></span>Disponibil pentru proiecte web</p>
+      <p class="pill reveal"><span class="pill-dot" aria-hidden="true"></span><span data-i18n="hero.pill">Disponibil pentru proiecte web</span></p>
 
-      <h1 class="hero-title reveal">
+      <h1 class="hero-title reveal" data-i18n-html="hero.title">
         Construiesc experiențe digitale
         <em>clare, utile și memorabile.</em>
       </h1>
 
       <div class="hero-bottom">
-        <p class="hero-lead reveal">
+        <p class="hero-lead reveal" data-i18n="hero.lead">
           Învăț, experimentez și transform ideile în site-uri ușor de înțeles
           și plăcute de folosit.
         </p>
 
         <div class="hero-actions reveal">
-          <a class="btn btn-solid" href="#proiecte">Vezi proiectele</a>
-          <a class="btn btn-outline" href="#contact">Hai să vorbim <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="btn btn-solid" href="#proiecte" data-i18n="hero.viewProjects">Vezi proiectele</a>
+          <a class="btn btn-outline" href="#contact"><span data-i18n="cta.talk">Hai să vorbim</span> <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
       </div>
 
       <ul class="hero-meta reveal">
-        <li>4 proiecte construite</li>
-        <li>Design · Cod · Mobil</li>
-        <li>Română</li>
+        <li data-i18n="hero.meta1">4 proiecte construite</li>
+        <li data-i18n="hero.meta2">Design · Cod · Mobil</li>
+        <li data-i18n="hero.meta3">RO · EN · RU</li>
       </ul>
     </div>
   </section>
@@ -104,9 +114,9 @@
     <div class="shell">
 
       <div class="section-head">
-        <p class="eyebrow">Proiecte selectate</p>
-        <h2 class="section-title" id="proiecte-titlu">Patru idei, patru lumi diferite.</h2>
-        <p class="section-note">
+        <p class="eyebrow" data-i18n="projects.eyebrow">Proiecte selectate</p>
+        <h2 class="section-title" id="proiecte-titlu" data-i18n="projects.title">Patru idei, patru lumi diferite.</h2>
+        <p class="section-note" data-i18n="projects.note">
           Fiecare proiect pornește de la o problemă simplă și caută cel mai clar
           drum spre o soluție utilă. Capturile de mai jos sunt luate din aplicațiile
           reale, rulate pe desktop (1440 × 900) și pe telefon (390 × 844).
@@ -120,42 +130,47 @@
             <img id="plantdoc-shot"
                  src="assets/img/plantdoc-01-acasa.webp"
                  alt="Pagina principală PlantDoc: titlul „Planta ta are o problemă?” și zona în care se încarcă fotografia plantei."
+                 data-i18n-attr="alt:pd.shotAlt1"
                  width="2160" height="1350" loading="lazy" decoding="async">
           </figure>
-          <div class="thumbs" role="tablist" aria-label="Capturi PlantDoc">
+          <div class="thumbs" role="tablist" aria-label="Capturi PlantDoc" data-i18n-attr="aria-label:pd.galleryAria">
             <button role="tab" type="button" aria-selected="true" aria-controls="plantdoc-shot"
                     data-src="assets/img/plantdoc-01-acasa.webp"
-                    data-alt="Pagina principală PlantDoc: titlul „Planta ta are o problemă?” și zona în care se încarcă fotografia plantei.">
+                    data-alt="Pagina principală PlantDoc: titlul „Planta ta are o problemă?” și zona în care se încarcă fotografia plantei."
+                    data-i18n-attr="data-alt:pd.shotAlt1">
               <img src="assets/img/plantdoc-01-acasa.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Acasă</span>
+              <span data-i18n="pd.thumb1">Acasă</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="plantdoc-shot"
                     data-src="assets/img/plantdoc-02-diagnostic.webp"
-                    data-alt="Diagnostic fără fotografie în PlantDoc: pasul 1 cu planta aleasă (Ficus lira) și pasul 2 cu descrierea liberă și lista de simptome.">
+                    data-alt="Diagnostic fără fotografie în PlantDoc: pasul 1 cu planta aleasă (Ficus lira) și pasul 2 cu descrierea liberă și lista de simptome."
+                    data-i18n-attr="data-alt:pd.shotAlt2">
               <img src="assets/img/plantdoc-02-diagnostic.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Diagnostic</span>
+              <span data-i18n="pd.thumb2">Diagnostic</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="plantdoc-shot"
                     data-src="assets/img/plantdoc-03-capabilitati.webp"
-                    data-alt="Secțiunea „Ce poate identifica PlantDoc”, cu problemele acoperite: frunze galbene, dăunători, boli fungice și altele.">
+                    data-alt="Secțiunea „Ce poate identifica PlantDoc”, cu problemele acoperite: frunze galbene, dăunători, boli fungice și altele."
+                    data-i18n-attr="data-alt:pd.shotAlt3">
               <img src="assets/img/plantdoc-03-capabilitati.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Ce acoperă</span>
+              <span data-i18n="pd.thumb3">Ce acoperă</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="plantdoc-shot"
                     data-src="assets/img/plantdoc-04-mobil.webp"
-                    data-alt="PlantDoc pe telefon: aceeași pagină principală, adaptată pe ecran de 390 × 844.">
+                    data-alt="PlantDoc pe telefon: aceeași pagină principală, adaptată pe ecran de 390 × 844."
+                    data-i18n-attr="data-alt:pd.shotAlt4">
               <img src="assets/img/plantdoc-04-mobil.webp" alt="" width="780" height="1688" loading="lazy" decoding="async">
-              <span>Mobil</span>
+              <span data-i18n="pd.thumb4">Mobil</span>
             </button>
           </div>
         </div>
 
         <div class="project-body">
-          <p class="project-index"><span>01</span> Îngrijirea plantelor <b>Proiect principal</b></p>
+          <p class="project-index"><span>01</span> <span data-i18n="pd.indexCategory">Îngrijirea plantelor</span> <b data-i18n="pd.indexBadge">Proiect principal</b></p>
           <h3 class="project-title" id="plantdoc-titlu">PlantDoc</h3>
-          <p class="project-tagline">O fotografie. Un răspuns clar. O plantă mai sănătoasă.</p>
+          <p class="project-tagline" data-i18n="pd.tagline">O fotografie. Un răspuns clar. O plantă mai sănătoasă.</p>
 
-          <p class="project-intro">
+          <p class="project-intro" data-i18n="pd.intro">
             O aplicație web care ajută oamenii să înțeleagă ce se întâmplă cu planta lor
             și ce au de făcut mai departe — pornind de la o fotografie sau, dacă nu au
             una la îndemână, de la câteva simptome bifate.
@@ -163,58 +178,58 @@
 
           <dl class="facts">
             <div>
-              <dt>Problema</dt>
-              <dd>Când o plantă se îngălbenește sau se usucă, majoritatea oamenilor caută prin forumuri și primesc zeci de răspunsuri contradictorii. Nu știu de unde să înceapă.</dd>
+              <dt data-i18n="facts.problemLabel">Problema</dt>
+              <dd data-i18n="pd.problem">Când o plantă se îngălbenește sau se usucă, majoritatea oamenilor caută prin forumuri și primesc zeci de răspunsuri contradictorii. Nu știu de unde să înceapă.</dd>
             </div>
             <div>
-              <dt>Soluția</dt>
-              <dd>Un singur ecran de start: încarci poza sau alegi planta și bifezi ce observi. Rezultatul este un diagnostic explicat pe înțeles, cu pași concreți de îngrijire și un chat pentru întrebări suplimentare.</dd>
+              <dt data-i18n="facts.solutionLabel">Soluția</dt>
+              <dd data-i18n="pd.solution">Un singur ecran de start: încarci poza sau alegi planta și bifezi ce observi. Rezultatul este un diagnostic explicat pe înțeles, cu pași concreți de îngrijire și un chat pentru întrebări suplimentare.</dd>
             </div>
           </dl>
 
-          <h4 class="mini-title">Funcții</h4>
+          <h4 class="mini-title" data-i18n="label.features">Funcții</h4>
           <ul class="chips">
-            <li>Analiză din fotografie (cameră, încărcare sau drag &amp; drop)</li>
-            <li>Diagnostic fără poză, pe bază de simptome</li>
-            <li>Autocomplete pentru peste 100 de plante</li>
-            <li>Chat de continuare pe rezultat</li>
-            <li>Istoric local al analizelor</li>
-            <li>Temă luminoasă și întunecată</li>
-            <li>Tipărirea rezultatului</li>
+            <li data-i18n-html="pd.f1">Analiză din fotografie (cameră, încărcare sau drag &amp; drop)</li>
+            <li data-i18n="pd.f2">Diagnostic fără poză, pe bază de simptome</li>
+            <li data-i18n="pd.f3">Autocomplete pentru peste 100 de plante</li>
+            <li data-i18n="pd.f4">Chat de continuare pe rezultat</li>
+            <li data-i18n="pd.f5">Istoric local al analizelor</li>
+            <li data-i18n="pd.f6">Temă luminoasă și întunecată</li>
+            <li data-i18n="pd.f7">Tipărirea rezultatului</li>
           </ul>
 
-          <h4 class="mini-title">Tehnologii</h4>
+          <h4 class="mini-title" data-i18n="label.tech">Tehnologii</h4>
           <ul class="chips chips-tech">
-            <li>HTML semantic</li>
-            <li>CSS (variabile de temă)</li>
-            <li>JavaScript</li>
-            <li>Fără pas de build</li>
+            <li data-i18n="t.htmlSemantic">HTML semantic</li>
+            <li data-i18n="t.cssThemeVars">CSS (variabile de temă)</li>
+            <li data-i18n="t.javascript">JavaScript</li>
+            <li data-i18n="t.noBuildStep">Fără pas de build</li>
             <li>localStorage</li>
             <li>API de model AI</li>
           </ul>
 
           <div class="split">
             <div>
-              <h4 class="mini-title">Contribuția mea</h4>
-              <p>Am construit tot proiectul: structura paginii, designul, fluxurile de utilizare (fotografie și simptome), textele în română, tema luminoasă/întunecată, istoricul local și integrarea cu modelul AI.</p>
+              <h4 class="mini-title" data-i18n="label.contribution">Contribuția mea</h4>
+              <p data-i18n="pd.contrib">Am construit tot proiectul: structura paginii, designul, fluxurile de utilizare (fotografie și simptome), textele în română, tema luminoasă/întunecată, istoricul local și integrarea cu modelul AI.</p>
             </div>
             <div>
-              <h4 class="mini-title">Stare</h4>
-              <p><span class="status status-live">Publicat</span> Interfața și istoricul funcționează imediat. Diagnosticul cere o cheie API introdusă de utilizator în Setări; cheia rămâne doar în browserul lui.</p>
+              <h4 class="mini-title" data-i18n="label.state">Stare</h4>
+              <p><span class="status status-live" data-i18n="status.live">Publicat</span> <span data-i18n="pd.stateText">Interfața și istoricul funcționează imediat. Diagnosticul cere o cheie API introdusă de utilizator în Setări; cheia rămâne doar în browserul lui.</span></p>
             </div>
           </div>
 
-          <h4 class="mini-title">Ce poate fi îmbunătățit</h4>
+          <h4 class="mini-title" data-i18n="label.improvements">Ce poate fi îmbunătățit</h4>
           <ul class="list-arrow">
-            <li>Mutarea cheii API pe server, ca vizitatorii să nu fie nevoiți să aducă una proprie.</li>
-            <li>Separarea CSS-ului și a JavaScript-ului în fișiere proprii — acum totul stă într-un singur <code>index.html</code>.</li>
-            <li>O bibliotecă de plante disponibilă și fără conexiune, pentru sfaturi de bază.</li>
-            <li>Export PDF al diagnosticului.</li>
+            <li data-i18n="pd.i1">Mutarea cheii API pe server, ca vizitatorii să nu fie nevoiți să aducă una proprie.</li>
+            <li data-i18n-html="pd.i2">Separarea CSS-ului și a JavaScript-ului în fișiere proprii — acum totul stă într-un singur <code>index.html</code>.</li>
+            <li data-i18n="pd.i3">O bibliotecă de plante disponibilă și fără conexiune, pentru sfaturi de bază.</li>
+            <li data-i18n="pd.i4">Export PDF al diagnosticului.</li>
           </ul>
 
           <p class="project-links">
-            <a class="btn btn-solid btn-sm" href="https://plantdoc-rouge.vercel.app" target="_blank" rel="noopener noreferrer">Vezi site-ul <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="link-plain" href="https://github.com/andreimuntean1123-crypto/plantdoc" target="_blank" rel="noopener noreferrer">Cod sursă <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-solid btn-sm" href="https://plantdoc-rouge.vercel.app" target="_blank" rel="noopener noreferrer"><span data-i18n="cta.viewSite">Vezi site-ul</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="link-plain" href="https://github.com/andreimuntean1123-crypto/plantdoc" target="_blank" rel="noopener noreferrer"><span data-i18n="cta.sourceCode">Cod sursă</span> <span class="arrow" aria-hidden="true">↗</span></a>
           </p>
         </div>
       </article>
@@ -226,48 +241,54 @@
             <img id="honni-shot"
                  src="assets/img/honni-01-acasa.webp"
                  alt="Pagina principală Honni AI: titlul „Gătește mai bine. Mănâncă mai inteligent.” și trei butoane către rețete, analiză foto și bucătăriile lumii."
+                 data-i18n-attr="alt:ha.shotAlt1"
                  width="2160" height="1350" loading="lazy" decoding="async">
           </figure>
-          <div class="thumbs" role="tablist" aria-label="Capturi Honni AI">
+          <div class="thumbs" role="tablist" aria-label="Capturi Honni AI" data-i18n-attr="aria-label:ha.galleryAria">
             <button role="tab" type="button" aria-selected="true" aria-controls="honni-shot"
                     data-src="assets/img/honni-01-acasa.webp"
-                    data-alt="Pagina principală Honni AI: titlul „Gătește mai bine. Mănâncă mai inteligent.” și trei butoane către rețete, analiză foto și bucătăriile lumii.">
+                    data-alt="Pagina principală Honni AI: titlul „Gătește mai bine. Mănâncă mai inteligent.” și trei butoane către rețete, analiză foto și bucătăriile lumii."
+                    data-i18n-attr="data-alt:ha.shotAlt1">
               <img src="assets/img/honni-01-acasa.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Acasă</span>
+              <span data-i18n="ha.thumb1">Acasă</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="honni-shot"
                     data-src="assets/img/honni-02-retete.webp"
-                    data-alt="Categoria „Feluri principale” din Honni AI: câmp de căutare, filtre și carduri de rețete cu timp, calorii, porții și dificultate.">
+                    data-alt="Categoria „Feluri principale” din Honni AI: câmp de căutare, filtre și carduri de rețete cu timp, calorii, porții și dificultate."
+                    data-i18n-attr="data-alt:ha.shotAlt2">
               <img src="assets/img/honni-02-retete.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Rețete</span>
+              <span data-i18n="ha.thumb2">Rețete</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="honni-shot"
                     data-src="assets/img/honni-03-analiza.webp"
-                    data-alt="Pagina „Analizează o fotografie” din Honni AI, cu zona de încărcare a imaginii cu mâncare.">
+                    data-alt="Pagina „Analizează o fotografie” din Honni AI, cu zona de încărcare a imaginii cu mâncare."
+                    data-i18n-attr="data-alt:ha.shotAlt3">
               <img src="assets/img/honni-03-analiza.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Analiză foto</span>
+              <span data-i18n="ha.thumb3">Analiză foto</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="honni-shot"
                     data-src="assets/img/honni-04-plan.webp"
-                    data-alt="Planificatorul alimentar din Honni AI, cu formularul de profil pentru generarea planului.">
+                    data-alt="Planificatorul alimentar din Honni AI, cu formularul de profil pentru generarea planului."
+                    data-i18n-attr="data-alt:ha.shotAlt4">
               <img src="assets/img/honni-04-plan.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Plan alimentar</span>
+              <span data-i18n="ha.thumb4">Plan alimentar</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="honni-shot"
                     data-src="assets/img/honni-05-mobil.webp"
-                    data-alt="Honni AI pe telefon: pagina principală adaptată pe ecran de 390 × 844, cu bara de navigare de jos.">
+                    data-alt="Honni AI pe telefon: pagina principală adaptată pe ecran de 390 × 844, cu bara de navigare de jos."
+                    data-i18n-attr="data-alt:ha.shotAlt5">
               <img src="assets/img/honni-05-mobil.webp" alt="" width="780" height="1688" loading="lazy" decoding="async">
-              <span>Mobil</span>
+              <span data-i18n="ha.thumb5">Mobil</span>
             </button>
           </div>
         </div>
 
         <div class="project-body">
-          <p class="project-index"><span>02</span> Gastronomie și nutriție</p>
+          <p class="project-index"><span>02</span> <span data-i18n="ha.indexCategory">Gastronomie și nutriție</span></p>
           <h3 class="project-title" id="honni-titlu">Honni AI</h3>
-          <p class="project-tagline">Idei bune pentru mesele de fiecare zi.</p>
+          <p class="project-tagline" data-i18n="ha.tagline">Idei bune pentru mesele de fiecare zi.</p>
 
-          <p class="project-intro">
+          <p class="project-intro" data-i18n="ha.intro">
             Cel mai mare proiect al meu: o aplicație de gastronomie cu bibliotecă de rețete,
             analiza fotografiilor cu mâncare, planificator alimentar și trei asistenți AI
             specializați. Interfața este disponibilă în română, rusă și engleză.
@@ -275,62 +296,62 @@
 
           <dl class="facts">
             <div>
-              <dt>Problema</dt>
-              <dd>„Ce gătim azi?” consumă timp în fiecare zi. Rețetele găsite online rareori țin cont de alergii, de bugetul disponibil sau de ce ai deja în frigider.</dd>
+              <dt data-i18n="facts.problemLabel">Problema</dt>
+              <dd data-i18n="ha.problem">„Ce gătim azi?” consumă timp în fiecare zi. Rețetele găsite online rareori țin cont de alergii, de bugetul disponibil sau de ce ai deja în frigider.</dd>
             </div>
             <div>
-              <dt>Soluția</dt>
-              <dd>Preferințele salvate în profil ajung automat la asistenții AI, iar rețetele se pot filtra după timp, calorii, dietă, buget și ingredientele pe care le ai acasă. De acolo, o rețetă poate merge direct în planul alimentar sau în lista de cumpărături.</dd>
+              <dt data-i18n="facts.solutionLabel">Soluția</dt>
+              <dd data-i18n="ha.solution">Preferințele salvate în profil ajung automat la asistenții AI, iar rețetele se pot filtra după timp, calorii, dietă, buget și ingredientele pe care le ai acasă. De acolo, o rețetă poate merge direct în planul alimentar sau în lista de cumpărături.</dd>
             </div>
           </dl>
 
-          <h4 class="mini-title">Funcții</h4>
+          <h4 class="mini-title" data-i18n="label.features">Funcții</h4>
           <ul class="chips">
-            <li>Bibliotecă de rețete cu filtre și căutare fără diacritice</li>
-            <li>Porții ajustabile, cu recalcularea cantităților</li>
-            <li>Analiza fotografiilor cu mâncare</li>
-            <li>Plan alimentar cu calcul BMR/TDEE (Mifflin–St Jeor)</li>
-            <li>16 bucătării internaționale</li>
-            <li>Listă de cumpărături pe raioane, cu export și tipărire</li>
-            <li>Favorite și istoric</li>
-            <li>Dictare și citire cu voce</li>
-            <li>Română · rusă · engleză</li>
-            <li>Temă luminoasă, întunecată sau de sistem</li>
+            <li data-i18n="ha.f1">Bibliotecă de rețete cu filtre și căutare fără diacritice</li>
+            <li data-i18n="ha.f2">Porții ajustabile, cu recalcularea cantităților</li>
+            <li data-i18n="ha.f3">Analiza fotografiilor cu mâncare</li>
+            <li data-i18n="ha.f4">Plan alimentar cu calcul BMR/TDEE (Mifflin–St Jeor)</li>
+            <li data-i18n="ha.f5">16 bucătării internaționale</li>
+            <li data-i18n="ha.f6">Listă de cumpărături pe raioane, cu export și tipărire</li>
+            <li data-i18n="ha.f7">Favorite și istoric</li>
+            <li data-i18n="ha.f8">Dictare și citire cu voce</li>
+            <li data-i18n="ha.f9">Română · rusă · engleză</li>
+            <li data-i18n="ha.f10">Temă luminoasă, întunecată sau de sistem</li>
           </ul>
 
-          <h4 class="mini-title">Tehnologii</h4>
+          <h4 class="mini-title" data-i18n="label.tech">Tehnologii</h4>
           <ul class="chips chips-tech">
-            <li>Next.js 15 (App Router)</li>
-            <li>React 19</li>
-            <li>TypeScript</li>
-            <li>Tailwind CSS</li>
-            <li>Framer Motion</li>
-            <li>Rute server-side pentru AI</li>
-            <li>Web Speech API</li>
+            <li data-i18n="t.nextjs">Next.js 15 (App Router)</li>
+            <li data-i18n="t.react19">React 19</li>
+            <li data-i18n="t.typescript">TypeScript</li>
+            <li data-i18n="t.tailwind">Tailwind CSS</li>
+            <li data-i18n="t.framerMotion">Framer Motion</li>
+            <li data-i18n="t.serverRoutesAi">Rute server-side pentru AI</li>
+            <li data-i18n="t.webSpeech">Web Speech API</li>
           </ul>
 
           <div class="split">
             <div>
-              <h4 class="mini-title">Contribuția mea</h4>
-              <p>Am condus proiectul de la structură până la detalii: arhitectura paginilor, designul, sistemul de filtre, prompturile celor trei agenți, traducerile în trei limbi, rutele server-side care țin cheia API departe de browser și regulile de siguranță ale răspunsurilor.</p>
+              <h4 class="mini-title" data-i18n="label.contribution">Contribuția mea</h4>
+              <p data-i18n="ha.contrib">Am condus proiectul de la structură până la detalii: arhitectura paginilor, designul, sistemul de filtre, prompturile celor trei agenți, traducerile în trei limbi, rutele server-side care țin cheia API departe de browser și regulile de siguranță ale răspunsurilor.</p>
             </div>
             <div>
-              <h4 class="mini-title">Stare</h4>
-              <p><span class="status status-live">Publicat</span> Funcționează complet și fără configurare, în mod demonstrativ. Cu o cheie API adăugată, cei trei agenți răspund în timp real.</p>
+              <h4 class="mini-title" data-i18n="label.state">Stare</h4>
+              <p><span class="status status-live" data-i18n="status.live">Publicat</span> <span data-i18n="ha.stateText">Funcționează complet și fără configurare, în mod demonstrativ. Cu o cheie API adăugată, cei trei agenți răspund în timp real.</span></p>
             </div>
           </div>
 
-          <h4 class="mini-title">Ce poate fi îmbunătățit</h4>
+          <h4 class="mini-title" data-i18n="label.improvements">Ce poate fi îmbunătățit</h4>
           <ul class="list-arrow">
-            <li>Fotografii reale pentru rețete, în locul ilustrațiilor generate.</li>
-            <li>Înlocuirea stratului local de conturi cu un serviciu dedicat (Firebase sau Supabase).</li>
-            <li>Teste automate pentru filtre și pentru calculul nutrițional.</li>
-            <li>Un mod offline pentru rețetele salvate.</li>
+            <li data-i18n="ha.i1">Fotografii reale pentru rețete, în locul ilustrațiilor generate.</li>
+            <li data-i18n="ha.i2">Înlocuirea stratului local de conturi cu un serviciu dedicat (Firebase sau Supabase).</li>
+            <li data-i18n="ha.i3">Teste automate pentru filtre și pentru calculul nutrițional.</li>
+            <li data-i18n="ha.i4">Un mod offline pentru rețetele salvate.</li>
           </ul>
 
           <p class="project-links">
-            <a class="btn btn-solid btn-sm" href="https://honni-ai.vercel.app" target="_blank" rel="noopener noreferrer">Vezi site-ul <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="link-plain" href="https://github.com/andreimuntean1123-crypto/HonniAI" target="_blank" rel="noopener noreferrer">Cod sursă <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-solid btn-sm" href="https://honni-ai.vercel.app" target="_blank" rel="noopener noreferrer"><span data-i18n="cta.viewSite">Vezi site-ul</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="link-plain" href="https://github.com/andreimuntean1123-crypto/HonniAI" target="_blank" rel="noopener noreferrer"><span data-i18n="cta.sourceCode">Cod sursă</span> <span class="arrow" aria-hidden="true">↗</span></a>
           </p>
         </div>
       </article>
@@ -342,42 +363,47 @@
             <img id="travel-shot"
                  src="assets/img/travel-01-planifica.webp"
                  alt="Pagina „Planifică o călătorie” din NextTravelAI: butonul de start al chestionarului AI și cei patru pași ai procesului."
+                 data-i18n-attr="alt:tr.shotAlt1"
                  width="2160" height="1350" loading="lazy" decoding="async">
           </figure>
-          <div class="thumbs" role="tablist" aria-label="Capturi NextTravelAI">
+          <div class="thumbs" role="tablist" aria-label="Capturi NextTravelAI" data-i18n-attr="aria-label:tr.galleryAria">
             <button role="tab" type="button" aria-selected="true" aria-controls="travel-shot"
                     data-src="assets/img/travel-01-planifica.webp"
-                    data-alt="Pagina „Planifică o călătorie” din NextTravelAI: butonul de start al chestionarului AI și cei patru pași ai procesului.">
+                    data-alt="Pagina „Planifică o călătorie” din NextTravelAI: butonul de start al chestionarului AI și cei patru pași ai procesului."
+                    data-i18n-attr="data-alt:tr.shotAlt1">
               <img src="assets/img/travel-01-planifica.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Planificare</span>
+              <span data-i18n="tr.thumb1">Planificare</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="travel-shot"
                     data-src="assets/img/travel-02-buget.webp"
-                    data-alt="Calculatorul de buget din NextTravelAI: cursoare pe categorii de cheltuieli, grafic circular și totalurile pe persoană și pe zi.">
+                    data-alt="Calculatorul de buget din NextTravelAI: cursoare pe categorii de cheltuieli, grafic circular și totalurile pe persoană și pe zi."
+                    data-i18n-attr="data-alt:tr.shotAlt2">
               <img src="assets/img/travel-02-buget.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Buget</span>
+              <span data-i18n="tr.thumb2">Buget</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="travel-shot"
                     data-src="assets/img/travel-03-agent.webp"
-                    data-alt="Agentul de călătorii AI din NextTravelAI, deschis în fereastra de chat, cu sugestii rapide de întrebări.">
+                    data-alt="Agentul de călătorii AI din NextTravelAI, deschis în fereastra de chat, cu sugestii rapide de întrebări."
+                    data-i18n-attr="data-alt:tr.shotAlt3">
               <img src="assets/img/travel-03-agent.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Agent AI</span>
+              <span data-i18n="tr.thumb3">Agent AI</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="travel-shot"
                     data-src="assets/img/travel-04-mobil.webp"
-                    data-alt="NextTravelAI pe telefon: pagina de planificare adaptată pe ecran de 390 × 844.">
+                    data-alt="NextTravelAI pe telefon: pagina de planificare adaptată pe ecran de 390 × 844."
+                    data-i18n-attr="data-alt:tr.shotAlt4">
               <img src="assets/img/travel-04-mobil.webp" alt="" width="780" height="1688" loading="lazy" decoding="async">
-              <span>Mobil</span>
+              <span data-i18n="tr.thumb4">Mobil</span>
             </button>
           </div>
         </div>
 
         <div class="project-body">
-          <p class="project-index"><span>03</span> Planificarea călătoriilor</p>
+          <p class="project-index"><span>03</span> <span data-i18n="tr.indexCategory">Planificarea călătoriilor</span></p>
           <h3 class="project-title" id="travel-titlu">NextTravelAI</h3>
-          <p class="project-tagline">Mai puțin timp căutând. Mai mult timp explorând.</p>
+          <p class="project-tagline" data-i18n="tr.tagline">Mai puțin timp căutând. Mai mult timp explorând.</p>
 
-          <p class="project-intro">
+          <p class="project-intro" data-i18n="tr.intro">
             Un agent de călătorii care pornește de la preferințele tale și construiește
             drumul până la capăt: destinații potrivite, itinerar zi cu zi, buget estimat
             și listă de bagaje.
@@ -385,60 +411,60 @@
 
           <dl class="facts">
             <div>
-              <dt>Problema</dt>
-              <dd>Planificarea unei vacanțe înseamnă zeci de tab-uri deschise. Compararea opțiunilor durează mult, iar la final rămâne senzația că poate ai ratat ceva mai potrivit.</dd>
+              <dt data-i18n="facts.problemLabel">Problema</dt>
+              <dd data-i18n="tr.problem">Planificarea unei vacanțe înseamnă zeci de tab-uri deschise. Compararea opțiunilor durează mult, iar la final rămâne senzația că poate ai ratat ceva mai potrivit.</dd>
             </div>
             <div>
-              <dt>Soluția</dt>
-              <dd>Un chestionar de 30 de întrebări care durează aproximativ trei minute și întoarce până la cinci destinații, fiecare cu o notă de compatibilitate și cu motivele din spate. Itinerarul rămâne editabil, iar bugetul se recalculează în timp real.</dd>
+              <dt data-i18n="facts.solutionLabel">Soluția</dt>
+              <dd data-i18n="tr.solution">Un chestionar de 30 de întrebări care durează aproximativ trei minute și întoarce până la cinci destinații, fiecare cu o notă de compatibilitate și cu motivele din spate. Itinerarul rămâne editabil, iar bugetul se recalculează în timp real.</dd>
             </div>
           </dl>
 
-          <h4 class="mini-title">Funcții</h4>
+          <h4 class="mini-title" data-i18n="label.features">Funcții</h4>
           <ul class="chips">
-            <li>Chestionar de 30 de întrebări, cu bară de progres</li>
-            <li>Recomandări cu notă de compatibilitate, avantaje și dezavantaje</li>
-            <li>Itinerar zi cu zi, editabil, cu export PDF</li>
-            <li>Calculator de buget cu grafic</li>
-            <li>Comparație între destinații și favorite</li>
-            <li>Listă de bagaje interactivă</li>
-            <li>Agent AI conversațional</li>
-            <li>Română · engleză, cu patru monede</li>
+            <li data-i18n="tr.f1">Chestionar de 30 de întrebări, cu bară de progres</li>
+            <li data-i18n="tr.f2">Recomandări cu notă de compatibilitate, avantaje și dezavantaje</li>
+            <li data-i18n="tr.f3">Itinerar zi cu zi, editabil, cu export PDF</li>
+            <li data-i18n="tr.f4">Calculator de buget cu grafic</li>
+            <li data-i18n="tr.f5">Comparație între destinații și favorite</li>
+            <li data-i18n="tr.f6">Listă de bagaje interactivă</li>
+            <li data-i18n="tr.f7">Agent AI conversațional</li>
+            <li data-i18n="tr.f8">Română · engleză · rusă, cu patru monede</li>
           </ul>
 
-          <h4 class="mini-title">Tehnologii</h4>
+          <h4 class="mini-title" data-i18n="label.tech">Tehnologii</h4>
           <ul class="chips chips-tech">
             <li>React 18</li>
-            <li>TypeScript</li>
-            <li>Vite</li>
-            <li>Tailwind CSS</li>
-            <li>React Router</li>
-            <li>Recharts</li>
-            <li>localStorage</li>
+            <li data-i18n="t.typescript">TypeScript</li>
+            <li data-i18n="t.vite">Vite</li>
+            <li data-i18n="t.tailwind">Tailwind CSS</li>
+            <li data-i18n="t.reactRouter">React Router</li>
+            <li data-i18n="t.recharts">Recharts</li>
+            <li data-i18n="t.localStorage">localStorage</li>
           </ul>
 
           <div class="split">
             <div>
-              <h4 class="mini-title">Contribuția mea</h4>
-              <p>Am construit aplicația în întregime: rutele și structura paginilor, chestionarul și logica de potrivire, itinerarul editabil, calculatorul de buget, agentul conversațional și textele în română.</p>
+              <h4 class="mini-title" data-i18n="label.contribution">Contribuția mea</h4>
+              <p data-i18n="tr.contrib">Am construit aplicația în întregime: rutele și structura paginilor, chestionarul și logica de potrivire, itinerarul editabil, calculatorul de buget, agentul conversațional și traducerea completă română · engleză · rusă.</p>
             </div>
             <div>
-              <h4 class="mini-title">Stare</h4>
-              <p><span class="status status-live">Publicat</span> Rulează în mod demonstrativ, fără cheie API, cu date pregătite dinainte. Prognoza meteo și harta sunt demonstrative și pregătite pentru conectarea la servicii reale.</p>
+              <h4 class="mini-title" data-i18n="label.state">Stare</h4>
+              <p><span class="status status-live" data-i18n="status.live">Publicat</span> <span data-i18n="tr.stateText">Rulează în mod demonstrativ, fără cheie API, cu date pregătite dinainte. Prognoza meteo și harta sunt demonstrative și pregătite pentru conectarea la servicii reale.</span></p>
             </div>
           </div>
 
-          <h4 class="mini-title">Ce poate fi îmbunătățit</h4>
+          <h4 class="mini-title" data-i18n="label.improvements">Ce poate fi îmbunătățit</h4>
           <ul class="list-arrow">
-            <li>Conectarea la servicii reale de zboruri, hoteluri, vreme și hărți.</li>
-            <li>Fotografiile vin de la un serviciu extern; găzduirea lor proprie ar face încărcarea mai sigură și mai rapidă.</li>
-            <li>Un chestionar mai scurt, opțional, pentru cei care vor un răspuns rapid.</li>
-            <li>Salvarea itinerarelor într-un cont real, nu doar pe dispozitiv.</li>
+            <li data-i18n="tr.i1">Conectarea la servicii reale de zboruri, hoteluri, vreme și hărți.</li>
+            <li data-i18n="tr.i2">Fotografiile vin de la un serviciu extern; găzduirea lor proprie ar face încărcarea mai sigură și mai rapidă.</li>
+            <li data-i18n="tr.i3">Un chestionar mai scurt, opțional, pentru cei care vor un răspuns rapid.</li>
+            <li data-i18n="tr.i4">Salvarea itinerarelor într-un cont real, nu doar pe dispozitiv.</li>
           </ul>
 
           <p class="project-links">
-            <a class="btn btn-solid btn-sm" href="https://next-travel-ai-one.vercel.app" target="_blank" rel="noopener noreferrer">Vezi site-ul <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="link-plain" href="https://github.com/andreimuntean1123-crypto/NextTravelAI" target="_blank" rel="noopener noreferrer">Cod sursă <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-solid btn-sm" href="https://next-travel-ai-one.vercel.app" target="_blank" rel="noopener noreferrer"><span data-i18n="cta.viewSite">Vezi site-ul</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="link-plain" href="https://github.com/andreimuntean1123-crypto/NextTravelAI" target="_blank" rel="noopener noreferrer"><span data-i18n="cta.sourceCode">Cod sursă</span> <span class="arrow" aria-hidden="true">↗</span></a>
           </p>
         </div>
       </article>
@@ -450,113 +476,119 @@
             <img id="resort-shot"
                  src="assets/img/resort-01-acasa.webp"
                  alt="Pagina principală Resort Del Sol: fotografie a resortului pe malul mării, titlul „Eleganță mediteraneeană, la câțiva pași de mare” și formularul de căutare a camerelor."
+                 data-i18n-attr="alt:rds.shotAlt1"
                  width="2160" height="1350" loading="lazy" decoding="async">
           </figure>
-          <div class="thumbs" role="tablist" aria-label="Capturi Resort Del Sol">
+          <div class="thumbs" role="tablist" aria-label="Capturi Resort Del Sol" data-i18n-attr="aria-label:rds.galleryAria">
             <button role="tab" type="button" aria-selected="true" aria-controls="resort-shot"
                     data-src="assets/img/resort-01-acasa.webp"
-                    data-alt="Pagina principală Resort Del Sol: fotografie a resortului pe malul mării, titlul „Eleganță mediteraneeană, la câțiva pași de mare” și formularul de căutare a camerelor.">
+                    data-alt="Pagina principală Resort Del Sol: fotografie a resortului pe malul mării, titlul „Eleganță mediteraneeană, la câțiva pași de mare” și formularul de căutare a camerelor."
+                    data-i18n-attr="data-alt:rds.shotAlt1">
               <img src="assets/img/resort-01-acasa.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Acasă</span>
+              <span data-i18n="rds.thumb1">Acasă</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="resort-shot"
                     data-src="assets/img/resort-02-camere.webp"
-                    data-alt="Lista de camere Resort Del Sol: carduri cu fotografie, descriere, număr de persoane, tipul de vedere și tariful orientativ pe noapte.">
+                    data-alt="Lista de camere Resort Del Sol: carduri cu fotografie, descriere, număr de persoane, tipul de vedere și tariful orientativ pe noapte."
+                    data-i18n-attr="data-alt:rds.shotAlt2">
               <img src="assets/img/resort-02-camere.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Camere</span>
+              <span data-i18n="rds.thumb2">Camere</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="resort-shot"
                     data-src="assets/img/resort-03-spa.webp"
-                    data-alt="Pagina de spa a resortului, cu prezentarea tratamentelor și a zonelor de relaxare.">
+                    data-alt="Pagina de spa a resortului, cu prezentarea tratamentelor și a zonelor de relaxare."
+                    data-i18n-attr="data-alt:rds.shotAlt3">
               <img src="assets/img/resort-03-spa.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Spa</span>
+              <span data-i18n="rds.thumb3">Spa</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="resort-shot"
                     data-src="assets/img/resort-04-rezervare.webp"
-                    data-alt="Fluxul de rezervare demonstrativ din Resort Del Sol, împărțit în pași.">
+                    data-alt="Fluxul de rezervare demonstrativ din Resort Del Sol, împărțit în pași."
+                    data-i18n-attr="data-alt:rds.shotAlt4">
               <img src="assets/img/resort-04-rezervare.webp" alt="" width="2160" height="1350" loading="lazy" decoding="async">
-              <span>Rezervare</span>
+              <span data-i18n="rds.thumb4">Rezervare</span>
             </button>
             <button role="tab" type="button" aria-selected="false" aria-controls="resort-shot"
                     data-src="assets/img/resort-05-mobil.webp"
-                    data-alt="Resort Del Sol pe telefon: pagina principală adaptată pe ecran de 390 × 844.">
+                    data-alt="Resort Del Sol pe telefon: pagina principală adaptată pe ecran de 390 × 844."
+                    data-i18n-attr="data-alt:rds.shotAlt5">
               <img src="assets/img/resort-05-mobil.webp" alt="" width="780" height="1688" loading="lazy" decoding="async">
-              <span>Mobil</span>
+              <span data-i18n="rds.thumb5">Mobil</span>
             </button>
           </div>
         </div>
 
         <div class="project-body">
-          <p class="project-index"><span>04</span> Ospitalitate <b class="b-warn">Proiect demonstrativ</b></p>
+          <p class="project-index"><span>04</span> <span data-i18n="rds.indexCategory">Ospitalitate</span> <b class="b-warn" data-i18n="rds.indexBadge">Proiect demonstrativ</b></p>
           <h3 class="project-title" id="resort-titlu">Resort Del Sol</h3>
-          <p class="project-tagline">O escapadă mediteraneeană, prezentată într-o experiență digitală elegantă.</p>
+          <p class="project-tagline" data-i18n="rds.tagline">O escapadă mediteraneeană, prezentată într-o experiență digitală elegantă.</p>
 
-          <p class="callout">
+          <p class="callout" data-i18n-html="rds.callout">
             <strong>Proiect conceptual.</strong> Resort Del Sol este un hotel fictiv de pe
             Costa del Sol, lângă Málaga. Nu a fost realizat pentru un client real. Tarifele
             afișate sunt orientative, iar rezervarea, plata și contul sunt demonstrative,
             fără backend.
           </p>
 
-          <p class="project-intro">
+          <p class="project-intro" data-i18n="rds.intro">
             Un site hotelier complet, construit ca exercițiu de proiect real: de la pagina
             de start până la paginile legale, la fluxul de rezervare și la varianta de telefon.
           </p>
 
           <dl class="facts">
             <div>
-              <dt>Problema</dt>
-              <dd>Multe hoteluri mici au site-uri greu de parcurs: camerele nu se pot compara, tarifele sunt ascunse, iar pe telefon experiența se rupe exact la pasul rezervării.</dd>
+              <dt data-i18n="facts.problemLabel">Problema</dt>
+              <dd data-i18n="rds.problem">Multe hoteluri mici au site-uri greu de parcurs: camerele nu se pot compara, tarifele sunt ascunse, iar pe telefon experiența se rupe exact la pasul rezervării.</dd>
             </div>
             <div>
-              <dt>Soluția</dt>
-              <dd>Zece pagini de cameră generate dintr-o singură sursă de date, un tabel de comparație, un flux de rezervare în cinci pași și o structură completă de pagini legale — totul static, rapid și ușor de întreținut.</dd>
+              <dt data-i18n="facts.solutionLabel">Soluția</dt>
+              <dd data-i18n="rds.solution">Zece pagini de cameră generate dintr-o singură sursă de date, un tabel de comparație, un flux de rezervare în cinci pași și o structură completă de pagini legale — totul static, rapid și ușor de întreținut.</dd>
             </div>
           </dl>
 
-          <h4 class="mini-title">Funcții</h4>
+          <h4 class="mini-title" data-i18n="label.features">Funcții</h4>
           <ul class="chips">
-            <li>10 pagini de cameră generate dintr-o sursă unică de date</li>
-            <li>Tabel de comparație între camere</li>
-            <li>Flux de rezervare în 5 pași (demonstrativ)</li>
-            <li>Galerie, restaurante, spa, piscină și plajă, experiențe</li>
-            <li>Nunți și evenimente</li>
-            <li>Schimbare de limbă și de monedă</li>
-            <li>11 pagini legale</li>
-            <li>Panou de accesibilitate și banner de cookie-uri</li>
-            <li>sitemap.xml și robots.txt</li>
+            <li data-i18n="rds.f1">10 pagini de cameră generate dintr-o sursă unică de date</li>
+            <li data-i18n="rds.f2">Tabel de comparație între camere</li>
+            <li data-i18n="rds.f3">Flux de rezervare în 5 pași (demonstrativ)</li>
+            <li data-i18n="rds.f4">Galerie, restaurante, spa, piscină și plajă, experiențe</li>
+            <li data-i18n="rds.f5">Nunți și evenimente</li>
+            <li data-i18n="rds.f6">Schimbare de limbă și de monedă</li>
+            <li data-i18n="rds.f7">11 pagini legale</li>
+            <li data-i18n="rds.f8">Panou de accesibilitate și banner de cookie-uri</li>
+            <li data-i18n="rds.f9">sitemap.xml și robots.txt</li>
           </ul>
 
-          <h4 class="mini-title">Tehnologii</h4>
+          <h4 class="mini-title" data-i18n="label.tech">Tehnologii</h4>
           <ul class="chips chips-tech">
-            <li>HTML semantic</li>
-            <li>CSS modular (base · components · themes)</li>
-            <li>JavaScript, fără framework</li>
-            <li>Fără pas de build</li>
+            <li data-i18n="t.htmlSemantic">HTML semantic</li>
+            <li data-i18n="t.cssModular">CSS modular (base · components · themes)</li>
+            <li data-i18n="t.jsNoFramework">JavaScript, fără framework</li>
+            <li data-i18n="t.noBuildStep">Fără pas de build</li>
           </ul>
 
           <div class="split">
             <div>
-              <h4 class="mini-title">Contribuția mea</h4>
-              <p>Am construit tot site-ul: structura de pagini, designul, datele camerelor, fluxul de rezervare demonstrativ, traducerile, schimbarea de monedă, opțiunile de accesibilitate și textele în română.</p>
+              <h4 class="mini-title" data-i18n="label.contribution">Contribuția mea</h4>
+              <p data-i18n="rds.contrib">Am construit tot site-ul: structura de pagini, designul, datele camerelor, fluxul de rezervare demonstrativ, traducerile, schimbarea de monedă, opțiunile de accesibilitate și textele în română.</p>
             </div>
             <div>
-              <h4 class="mini-title">Stare</h4>
-              <p><span class="status status-demo">Concept</span> Site static, complet navigabil. Datele juridice, adresa, contactele și tarifele finale ar trebui completate și confirmate înainte de o publicare reală.</p>
+              <h4 class="mini-title" data-i18n="label.state">Stare</h4>
+              <p><span class="status status-demo" data-i18n="status.concept">Concept</span> <span data-i18n="rds.stateText">Site static, complet navigabil. Datele juridice, adresa, contactele și tarifele finale ar trebui completate și confirmate înainte de o publicare reală.</span></p>
             </div>
           </div>
 
-          <h4 class="mini-title">Ce poate fi îmbunătățit</h4>
+          <h4 class="mini-title" data-i18n="label.improvements">Ce poate fi îmbunătățit</h4>
           <ul class="list-arrow">
-            <li>Conectarea la un motor real de rezervări și la o soluție de plată.</li>
-            <li>Fotografii licențiate ale unei proprietăți reale, în locul imaginilor de concept.</li>
-            <li>Un panou de administrare pentru tarife și disponibilitate.</li>
-            <li>Traducere completă în engleză și spaniolă.</li>
+            <li data-i18n="rds.i1">Conectarea la un motor real de rezervări și la o soluție de plată.</li>
+            <li data-i18n="rds.i2">Fotografii licențiate ale unei proprietăți reale, în locul imaginilor de concept.</li>
+            <li data-i18n="rds.i3">Un panou de administrare pentru tarife și disponibilitate.</li>
+            <li data-i18n="rds.i4">Traducere completă în engleză și spaniolă.</li>
           </ul>
 
           <p class="project-links">
-            <a class="btn btn-solid btn-sm" href="https://resortdelsol.vercel.app" target="_blank" rel="noopener noreferrer">Vezi site-ul <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="link-plain" href="https://github.com/andreimuntean1123-crypto/Resort-Del-Sol" target="_blank" rel="noopener noreferrer">Cod sursă <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-solid btn-sm" href="https://resortdelsol.vercel.app" target="_blank" rel="noopener noreferrer"><span data-i18n="cta.viewSite">Vezi site-ul</span> <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="link-plain" href="https://github.com/andreimuntean1123-crypto/Resort-Del-Sol" target="_blank" rel="noopener noreferrer"><span data-i18n="cta.sourceCode">Cod sursă</span> <span class="arrow" aria-hidden="true">↗</span></a>
           </p>
         </div>
       </article>
@@ -568,20 +600,20 @@
   <section class="about" id="despre" aria-labelledby="despre-titlu">
     <div class="shell about-grid">
       <div class="about-left reveal">
-        <p class="eyebrow">Despre mine</p>
-        <h2 class="section-title" id="despre-titlu">La început de drum, <em>dar cu treabă serioasă.</em></h2>
+        <p class="eyebrow" data-i18n="about.eyebrow">Despre mine</p>
+        <h2 class="section-title" id="despre-titlu" data-i18n-html="about.title">La început de drum, <em>dar cu treabă serioasă.</em></h2>
       </div>
       <div class="about-right reveal">
-        <p class="lede">
+        <p class="lede" data-i18n="about.lede">
           Sunt la începutul drumului în dezvoltarea web, dar construiesc cu seriozitate
           și curiozitate. Folosesc WordPress, cod și instrumente AI pentru a transforma
           ideile în experiențe digitale clare. Mă concentrez pe design, funcționalitate,
           versiunea mobilă și problema reală a utilizatorului.
         </p>
         <ul class="about-points">
-          <li><b>Ce am construit până acum</b> Patru proiecte complete — de la o aplicație cu bibliotecă de rețete și trei asistenți AI, până la un site hotelier static cu peste 25 de pagini.</li>
-          <li><b>Cum lucrez</b> Pornesc de la problemă, nu de la șablon. Verific fiecare buton, fiecare link și fiecare text înainte să spun că un proiect e gata.</li>
-          <li><b>Ce urmează</b> Primii clienți: afaceri locale și oameni cu idei bune care au nevoie de o prezență online mai clară.</li>
+          <li data-i18n-html="about.p1"><b>Ce am construit până acum</b> Patru proiecte complete — de la o aplicație cu bibliotecă de rețete și trei asistenți AI, până la un site hotelier static cu peste 25 de pagini.</li>
+          <li data-i18n-html="about.p2"><b>Cum lucrez</b> Pornesc de la problemă, nu de la șablon. Verific fiecare buton, fiecare link și fiecare text înainte să spun că un proiect e gata.</li>
+          <li data-i18n-html="about.p3"><b>Ce urmează</b> Primii clienți: afaceri locale și oameni cu idei bune care au nevoie de o prezență online mai clară.</li>
         </ul>
       </div>
     </div>
@@ -591,25 +623,25 @@
   <section class="process" id="proces" aria-labelledby="proces-titlu">
     <div class="shell">
       <div class="section-head">
-        <p class="eyebrow">Proces</p>
-        <h2 class="section-title" id="proces-titlu">Trei pași, fără surprize.</h2>
+        <p class="eyebrow" data-i18n="process.eyebrow">Proces</p>
+        <h2 class="section-title" id="proces-titlu" data-i18n="process.title">Trei pași, fără surprize.</h2>
       </div>
 
       <ol class="steps">
         <li class="reveal">
           <span class="step-num">01</span>
-          <h3>Înțeleg</h3>
-          <p>Clarific problema, publicul și obiectivul. Înainte să desenez ceva, vreau să știu pentru cine e site-ul și ce trebuie să facă vizitatorul pe el.</p>
+          <h3 data-i18n="process.s1title">Înțeleg</h3>
+          <p data-i18n="process.s1text">Clarific problema, publicul și obiectivul. Înainte să desenez ceva, vreau să știu pentru cine e site-ul și ce trebuie să facă vizitatorul pe el.</p>
         </li>
         <li class="reveal">
           <span class="step-num">02</span>
-          <h3>Construiesc</h3>
-          <p>Creez structura, designul și funcțiile. Textele, imaginile și fluxurile sunt gândite împreună, nu adăugate la final.</p>
+          <h3 data-i18n="process.s2title">Construiesc</h3>
+          <p data-i18n="process.s2text">Creez structura, designul și funcțiile. Textele, imaginile și fluxurile sunt gândite împreună, nu adăugate la final.</p>
         </li>
         <li class="reveal">
           <span class="step-num">03</span>
-          <h3>Verific</h3>
-          <p>Testez textele, butoanele, mobilul și experiența. Fiecare link deschis, fiecare formular completat, pe desktop și pe telefon.</p>
+          <h3 data-i18n="process.s3title">Verific</h3>
+          <p data-i18n="process.s3text">Testez textele, butoanele, mobilul și experiența. Fiecare link deschis, fiecare formular completat, pe desktop și pe telefon.</p>
         </li>
       </ol>
     </div>
@@ -619,19 +651,19 @@
   <section class="services" id="servicii" aria-labelledby="servicii-titlu">
     <div class="shell">
       <div class="section-head">
-        <p class="eyebrow">Servicii</p>
-        <h2 class="section-title" id="servicii-titlu">Cu ce te pot ajuta.</h2>
+        <p class="eyebrow" data-i18n="services.eyebrow">Servicii</p>
+        <h2 class="section-title" id="servicii-titlu" data-i18n="services.title">Cu ce te pot ajuta.</h2>
       </div>
 
       <ul class="service-list">
-        <li class="reveal"><span class="service-num">01</span><h3>Site-uri de prezentare</h3><p>Un site clar care spune cine ești, ce oferi și cum poți fi contactat.</p></li>
-        <li class="reveal"><span class="service-num">02</span><h3>Pagini pentru afaceri locale</h3><p>Program, servicii, locație și un buton de contact care se vede din primul ecran.</p></li>
-        <li class="reveal"><span class="service-num">03</span><h3>Site-uri simple, fără AI</h3><p>Pur vizual — text, imagini, un formular care trimite oferta sau înregistrează vizitatorul. Fără cheie API, fără cont AI, fără costuri lunare ascunse.</p></li>
-        <li class="reveal"><span class="service-num">04</span><h3>Landing pages</h3><p>O singură pagină, un singur obiectiv: un formular de contact sau de înregistrare, gata de trimis din prima zi.</p></li>
-        <li class="reveal"><span class="service-num">05</span><h3>Boți pentru Telegram</h3><p>Un bot care răspunde automat, preia comenzi sau programări și trimite notificări direct în Telegram.</p></li>
-        <li class="reveal"><span class="service-num">06</span><h3>Redesign pentru site-uri vechi</h3><p>Păstrăm ce funcționează, reparăm ce încurcă vizitatorul.</p></li>
-        <li class="reveal"><span class="service-num">07</span><h3>Adaptare pentru mobil</h3><p>Site-ul arată și funcționează bine pe telefon, nu doar pe calculator.</p></li>
-        <li class="reveal"><span class="service-num">08</span><h3>Prototipuri și proiecte demonstrative</h3><p>O variantă funcțională a ideii, pe care o poți arăta înainte de a investi mai mult.</p></li>
+        <li class="reveal"><span class="service-num">01</span><h3 data-i18n="services.s1title">Site-uri de prezentare</h3><p data-i18n="services.s1text">Un site clar care spune cine ești, ce oferi și cum poți fi contactat.</p></li>
+        <li class="reveal"><span class="service-num">02</span><h3 data-i18n="services.s2title">Pagini pentru afaceri locale</h3><p data-i18n="services.s2text">Program, servicii, locație și un buton de contact care se vede din primul ecran.</p></li>
+        <li class="reveal"><span class="service-num">03</span><h3 data-i18n="services.s3title">Site-uri simple, fără AI</h3><p data-i18n="services.s3text">Pur vizual — text, imagini, un formular care trimite oferta sau înregistrează vizitatorul. Fără cheie API, fără cont AI, fără costuri lunare ascunse.</p></li>
+        <li class="reveal"><span class="service-num">04</span><h3 data-i18n="services.s4title">Landing pages</h3><p data-i18n="services.s4text">O singură pagină, un singur obiectiv: un formular de contact sau de înregistrare, gata de trimis din prima zi.</p></li>
+        <li class="reveal"><span class="service-num">05</span><h3 data-i18n="services.s5title">Boți pentru Telegram</h3><p data-i18n="services.s5text">Un bot care răspunde automat, preia comenzi sau programări și trimite notificări direct în Telegram.</p></li>
+        <li class="reveal"><span class="service-num">06</span><h3 data-i18n="services.s6title">Redesign pentru site-uri vechi</h3><p data-i18n="services.s6text">Păstrăm ce funcționează, reparăm ce încurcă vizitatorul.</p></li>
+        <li class="reveal"><span class="service-num">07</span><h3 data-i18n="services.s7title">Adaptare pentru mobil</h3><p data-i18n="services.s7text">Site-ul arată și funcționează bine pe telefon, nu doar pe calculator.</p></li>
+        <li class="reveal"><span class="service-num">08</span><h3 data-i18n="services.s8title">Prototipuri și proiecte demonstrative</h3><p data-i18n="services.s8text">O variantă funcțională a ideii, pe care o poți arăta înainte de a investi mai mult.</p></li>
       </ul>
     </div>
   </section>
@@ -650,9 +682,9 @@
   <section class="contact" id="contact" aria-labelledby="contact-titlu">
     <div class="shell contact-grid">
       <div class="contact-intro">
-        <p class="eyebrow">Contact</p>
-        <h2 class="contact-title" id="contact-titlu">Ai un proiect? <em>Hai să vorbim.</em></h2>
-        <p class="contact-lead">
+        <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+        <h2 class="contact-title" id="contact-titlu" data-i18n-html="contact.title">Ai un proiect? <em>Hai să vorbim.</em></h2>
+        <p class="contact-lead" data-i18n="contact.lead">
           Scrie-mi cum te pot contacta și câteva cuvinte despre ce ai nevoie.
           Mesajul ajunge direct la mine — n-ai nevoie de nimic altceva deschis.
         </p>
@@ -667,7 +699,7 @@
         <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
 
         <div class="field">
-          <label for="cf-contact">E-mail, Telegram sau telefon</label>
+          <label for="cf-contact" data-i18n="contact.labelContact">E-mail, Telegram sau telefon</label>
           <input
             type="text"
             id="cf-contact"
@@ -675,38 +707,40 @@
             required
             autocomplete="off"
             placeholder="nume@exemplu.com · @username · +373 6xx xxx xxx"
+            data-i18n-attr="placeholder:contact.placeholderContact"
           >
         </div>
 
         <div class="field">
-          <label for="cf-service">Ce te interesează</label>
+          <label for="cf-service" data-i18n="contact.labelService">Ce te interesează</label>
           <select id="cf-service" name="service">
-            <option value="">Alege o opțiune (opțional)</option>
-            <option>Site de prezentare</option>
-            <option>Pagină pentru afacere locală</option>
-            <option>Site simplu, fără AI</option>
-            <option>Landing page</option>
-            <option>Bot pentru Telegram</option>
-            <option>Redesign pentru un site vechi</option>
-            <option>Adaptare pentru mobil</option>
-            <option>Prototip sau proiect demonstrativ</option>
-            <option>Altceva</option>
+            <option value="" data-i18n="contact.optionChoose">Alege o opțiune (opțional)</option>
+            <option data-i18n="contact.opt1">Site de prezentare</option>
+            <option data-i18n="contact.opt2">Pagină pentru afacere locală</option>
+            <option data-i18n="contact.opt3">Site simplu, fără AI</option>
+            <option data-i18n="contact.opt4">Landing page</option>
+            <option data-i18n="contact.opt5">Bot pentru Telegram</option>
+            <option data-i18n="contact.opt6">Redesign pentru un site vechi</option>
+            <option data-i18n="contact.opt7">Adaptare pentru mobil</option>
+            <option data-i18n="contact.opt8">Prototip sau proiect demonstrativ</option>
+            <option data-i18n="contact.opt9">Altceva</option>
           </select>
         </div>
 
         <div class="field">
-          <label for="cf-message">Spune-mi mai multe</label>
+          <label for="cf-message" data-i18n="contact.labelMessage">Spune-mi mai multe</label>
           <textarea
             id="cf-message"
             name="message"
             rows="4"
             required
             placeholder="Ce vrei să construiești, pentru cine e site-ul, orice detaliu util."
+            data-i18n-attr="placeholder:contact.placeholderMessage"
           ></textarea>
         </div>
 
         <button type="submit" class="btn btn-solid" id="cf-submit">
-          <span class="cf-submit-label">Trimite mesajul</span>
+          <span class="cf-submit-label" data-i18n="contact.submit">Trimite mesajul</span>
           <span class="arrow" aria-hidden="true">↗</span>
         </button>
 
@@ -724,11 +758,12 @@
       </span>
       Narvia Studio
     </p>
-    <p class="footer-note">Capturile din pagină sunt luate din aplicațiile reale. Resort Del Sol este un proiect demonstrativ pentru un hotel fictiv.</p>
-    <p class="footer-top"><a href="#top">Înapoi sus <span class="arrow" aria-hidden="true">↑</span></a></p>
+    <p class="footer-note" data-i18n="footer.note">Capturile din pagină sunt luate din aplicațiile reale. Resort Del Sol este un proiect demonstrativ pentru un hotel fictiv.</p>
+    <p class="footer-top"><a href="#top"><span data-i18n="footer.top">Înapoi sus</span> <span class="arrow" aria-hidden="true">↑</span></a></p>
   </div>
 </footer>
 
+<script src="assets/js/i18n.js" defer></script>
 <script src="assets/js/main.js" defer></script>
 <script src="assets/js/contact.js" defer></script>
 </body>

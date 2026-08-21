@@ -1,6 +1,7 @@
 # Narvia Studio — portofoliu web
 
-Site de portofoliu, într-o singură pagină, în română. Prezintă patru proiecte —
+Site de portofoliu, într-o singură pagină, disponibil în **română, engleză și
+rusă** (comutator de limbă în antet). Prezintă patru proiecte —
 **PlantDoc**, **Honni AI**, **NextTravelAI** și **Resort Del Sol** — cu problema,
 soluția, funcțiile, tehnologiile, contribuția mea, starea proiectului și capturi
 luate din aplicațiile reale.
@@ -38,6 +39,7 @@ index.html                 toată pagina — antet, hero, proiecte, despre,
 assets/css/style.css       designul, în ordinea secțiunilor din pagină
 assets/css/fonts.css       declarațiile de font (fișiere găzduite local)
 assets/js/main.js          meniul de telefon, galeria de capturi, animațiile
+assets/js/i18n.js          traducerea RO / EN / RU (dicționar + comutatorul de limbă)
 assets/js/contact.js       formularul de contact (mailto, fără server)
 assets/fonts/              Inter Tight și Instrument Serif (.woff2)
 assets/img/                capturile celor patru proiecte, logo-ul, imaginea Open Graph
@@ -125,6 +127,30 @@ luminozitate și contrast — doar culoarea a fost scoasă.
 Sunt direct în `index.html`, fiecare proiect într-un `<article class="project">`.
 Structura se repetă identic la toate patru, deci ce înveți la primul se aplică
 peste tot.
+
+### Traducerile (RO / EN / RU)
+
+Site-ul are un comutator de limbă în antet (RO · EN · RU), atât în meniul de
+desktop cât și în cel de telefon. Tot ce ține de traducere e centralizat în
+`assets/js/i18n.js`:
+
+- un singur dicționar `dict` cu trei chei (`ro`, `en`, `ru`), fiecare cu toate
+  textele din pagină;
+- elementele din `index.html` marchează ce trebuie tradus prin atribute:
+  `data-i18n="cheie"` (înlocuiește textul), `data-i18n-html="cheie"` (pentru
+  texte cu `<em>`/`<b>`/`<code>` în ele) și `data-i18n-attr="attr:cheie"`
+  (pentru `alt`, `placeholder`, `aria-label` etc.);
+- limba aleasă se ține minte în `localStorage`, deci rămâne aceeași la
+  următoarea vizită.
+
+Ca să adaugi sau să corectezi un text, cauți cheia (ex. `'hero.lead'`) în cele
+trei blocuri din `dict` — română, engleză, rusă — și o modifici pe fiecare.
+Dacă adaugi un text complet nou, îi dai o cheie nouă în toate cele trei
+blocuri și pui atributul `data-i18n` potrivit pe elementul din `index.html`.
+
+Numele proiectelor (PlantDoc, Honni AI, NextTravelAI, Resort Del Sol) și numele
+mărcii (**Narvia Studio**) rămân neschimbate în toate limbile — sunt nume
+proprii, nu texte de tradus.
 
 ### Adăugarea unui proiect nou
 

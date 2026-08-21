@@ -19,7 +19,10 @@
   if (toggle && menu) {
     var setMenu = function (open) {
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.querySelector('.sr-only').textContent = open ? 'Închide meniul' : 'Deschide meniul';
+      var i18n = window.NarviaI18n;
+      toggle.querySelector('.sr-only').textContent = i18n
+        ? i18n.t(open ? 'nav.closeMenu' : 'nav.openMenu', i18n.getLang())
+        : (open ? 'Închide meniul' : 'Deschide meniul');
       menu.dataset.open = String(open);
       menu.hidden = !open;
     };

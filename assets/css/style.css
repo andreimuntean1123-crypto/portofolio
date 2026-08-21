@@ -283,6 +283,34 @@ code {
 }
 .nav-mobile a:last-child { border-bottom: 0; }
 
+.lang-switch { display: flex; align-items: center; gap: .3rem; }
+.nav-desktop .lang-switch { margin-left: .25rem; }
+.lang-switch button {
+  border: 1px solid var(--line);
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--gray-text);
+  padding: .35rem .6rem;
+  border-radius: 999px;
+  transition: color .2s var(--ease), background .2s var(--ease), border-color .2s var(--ease);
+}
+.lang-switch button:hover { color: var(--black); border-color: var(--black); }
+.lang-switch button[aria-pressed="true"] {
+  background: var(--black);
+  color: var(--white);
+  border-color: var(--black);
+}
+.nav-mobile .lang-switch {
+  margin: .5rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+.nav-mobile .lang-switch button { font-size: .875rem; padding: .5rem .85rem; }
+
 /* ---------- 4. Prima secțiune ---------- */
 .hero { padding: clamp(4rem, 12vw, 8.5rem) 0 clamp(4rem, 9vw, 7rem); }
 
